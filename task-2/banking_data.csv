@@ -1,0 +1,16 @@
+CustomerID,Name,Age,Gender,AccountType,Balance,LoanAmount,CreditScore,City,DefaultRisk
+101,Amit,25,Male,Savings,,,750,Ahmedabad,Low
+102,Priya,30,,Current,120000,50000,680,Surat,Medium
+103,Rahul,,Male,Savings,75000,200000,620,Vadodara,High
+104,Neha,28,,Current,98000,,790,Rajkot,Low
+105,Karan,35,Male,Savings,56000,150000,640,Ahmedabad,High
+106,Riya,23,Female,Savings,,,810,Surat,Low
+107,Arjun,45,Male,Current,150000,300000,590,Vadodara,High
+108,Sneha,,Female,Savings,,,710,Rajkot,Medium
+109,Vivek,29,,Current,89000,25000,720,Ahmedabad,Low
+110,Pooja,,,Savings,54000,175000,650,Surat,High
+111,Manish,50,Male,Current,,500000,580,Vadodara,High
+112,Kavya,,Female,Savings,41000,,805,Rajkot,Low
+113,Ajay,31,Male,Current,95000,75000,700,Ahmedabad,Medium
+114,Nisha,,,Savings,38000,,820,Surat,Low
+115,Rohan,42,Male,Current,,220000,610,Vadodara,High
