@@ -1,0 +1,1001 @@
+Checking Account,Loan Duration (Months),Credit History,Loan Purpose,Loan Amount,Savings,Employment Duration,Installment Rate,Personal Status,Other Parties,Residence Since (Years),Property,Age,Other Payment Plans,Housing,Existing Credits,Job,Dependents,Telephone,Foreign Worker,Credit Risk
+< 0 DM,6,Critical Account,TV/Radio,1169,Unknown/No Savings,>7 Years,4,Male Single,None,4,Real Estate,67,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,48,Existing Credits Paid,TV/Radio,5951,<100 DM,1-4 Years,2,Female Divorced/Married,None,2,Real Estate,22,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Critical Account,Education,2096,<100 DM,4-7 Years,2,Male Single,None,3,Real Estate,49,None,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,42,Existing Credits Paid,Furniture/Equipment,7882,<100 DM,4-7 Years,2,Male Single,Guarantor,4,Life Insurance,45,None,Free,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,24,Delay in Paying,Car (New),4870,<100 DM,1-4 Years,3,Male Single,None,4,Unknown Property,53,None,Free,2,Skilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,36,Existing Credits Paid,Education,9055,Unknown/No Savings,1-4 Years,2,Male Single,None,4,Unknown Property,35,None,Free,1,Unskilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Furniture/Equipment,2835,500-1000 DM,>7 Years,3,Male Single,None,4,Life Insurance,53,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,36,Existing Credits Paid,Car (Used),6948,<100 DM,1-4 Years,2,Male Single,None,2,Car/Other,35,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,3059,>1000 DM,4-7 Years,2,Male Divorced/Separated,None,4,Real Estate,61,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,30,Critical Account,Car (New),5234,<100 DM,Unemployed,4,Male Married/Widowed,None,2,Car/Other,28,None,Own House,2,Highly Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),1295,<100 DM,<1 Year,3,Female Divorced/Married,None,1,Car/Other,25,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,48,Existing Credits Paid,Business,4308,<100 DM,<1 Year,3,Female Divorced/Married,None,4,Life Insurance,24,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,1567,<100 DM,1-4 Years,1,Female Divorced/Married,None,1,Car/Other,22,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,Critical Account,Car (New),1199,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,60,None,Own House,2,Unskilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,15,Existing Credits Paid,Car (New),1403,<100 DM,1-4 Years,2,Female Divorced/Married,None,4,Car/Other,28,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,TV/Radio,1282,100-500 DM,1-4 Years,4,Female Divorced/Married,None,2,Car/Other,32,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,TV/Radio,2424,Unknown/No Savings,>7 Years,4,Male Single,None,4,Life Insurance,53,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,30,No Credits/All Paid,Business,8072,Unknown/No Savings,<1 Year,2,Male Single,None,3,Car/Other,25,Bank,Own House,3,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,Car (Used),12579,<100 DM,>7 Years,4,Female Divorced/Married,None,2,Unknown Property,44,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,3430,500-1000 DM,>7 Years,3,Male Single,None,2,Car/Other,31,None,Own House,1,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,9,Critical Account,Car (New),2134,<100 DM,1-4 Years,4,Male Single,None,4,Car/Other,48,None,Own House,3,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,6,Existing Credits Paid,TV/Radio,2647,500-1000 DM,1-4 Years,2,Male Single,None,3,Real Estate,44,None,Rent,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,10,Critical Account,Car (New),2241,<100 DM,<1 Year,1,Male Single,None,3,Real Estate,48,None,Rent,2,Unskilled,2,No Telephone,No,Good Credit
+0 to 200 DM,12,Critical Account,Car (Used),1804,100-500 DM,<1 Year,3,Male Single,None,4,Life Insurance,44,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,10,Critical Account,Furniture/Equipment,2069,Unknown/No Savings,1-4 Years,2,Male Married/Widowed,None,1,Car/Other,26,None,Own House,2,Skilled,1,No Telephone,No,Good Credit
+< 0 DM,6,Existing Credits Paid,Furniture/Equipment,1374,<100 DM,1-4 Years,1,Male Single,None,2,Real Estate,36,Bank,Own House,1,Unskilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,6,No Credits/All Paid,TV/Radio,426,<100 DM,>7 Years,4,Male Married/Widowed,None,4,Car/Other,39,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,12,All Credits Paid,TV/Radio,409,>1000 DM,1-4 Years,3,Female Divorced/Married,None,3,Real Estate,42,None,Rent,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,7,Existing Credits Paid,TV/Radio,2415,<100 DM,1-4 Years,3,Male Single,Guarantor,2,Real Estate,34,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,60,Delay in Paying,Business,6836,<100 DM,>7 Years,3,Male Single,None,4,Unknown Property,63,None,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,18,Existing Credits Paid,Business,1913,>1000 DM,<1 Year,3,Male Married/Widowed,None,3,Real Estate,36,Bank,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,4020,<100 DM,1-4 Years,2,Male Single,None,2,Car/Other,27,Stores,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,Car (New),5866,100-500 DM,1-4 Years,2,Male Single,None,2,Car/Other,30,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Business,1264,Unknown/No Savings,>7 Years,4,Male Single,None,4,Unknown Property,57,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,12,Existing Credits Paid,Furniture/Equipment,1474,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Life Insurance,33,Bank,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,45,Critical Account,TV/Radio,4746,<100 DM,<1 Year,4,Male Single,None,2,Life Insurance,25,None,Own House,2,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,48,Critical Account,Education,6110,<100 DM,1-4 Years,1,Male Single,None,3,Unknown Property,31,Bank,Free,1,Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,18,Existing Credits Paid,TV/Radio,2100,<100 DM,1-4 Years,4,Male Single,Co-applicant,2,Real Estate,37,Stores,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,10,Existing Credits Paid,Domestic Appliances,1225,<100 DM,1-4 Years,2,Male Single,None,2,Car/Other,37,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,9,Existing Credits Paid,TV/Radio,458,<100 DM,1-4 Years,4,Male Single,None,3,Real Estate,24,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,30,Existing Credits Paid,TV/Radio,2333,500-1000 DM,>7 Years,4,Male Single,None,2,Car/Other,30,Bank,Own House,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,1158,500-1000 DM,1-4 Years,3,Male Divorced/Separated,None,1,Car/Other,26,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Delay in Paying,Repairs,6204,<100 DM,1-4 Years,2,Male Single,None,4,Real Estate,44,None,Own House,1,Unskilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,30,Critical Account,Car (Used),6187,100-500 DM,4-7 Years,1,Male Married/Widowed,None,4,Car/Other,24,None,Rent,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,48,Critical Account,Car (Used),6143,<100 DM,>7 Years,4,Female Divorced/Married,None,4,Unknown Property,58,Stores,Free,2,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,11,Critical Account,Car (New),1393,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Car/Other,35,None,Own House,2,Highly Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Existing Credits Paid,TV/Radio,2299,500-1000 DM,>7 Years,4,Male Single,None,4,Car/Other,39,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,6,Existing Credits Paid,Car (Used),1352,500-1000 DM,Unemployed,1,Female Divorced/Married,None,2,Life Insurance,23,None,Rent,1,Unemployed,1,Has Telephone,Yes,Good Credit
+No Checking Account,11,Critical Account,Car (New),7228,<100 DM,1-4 Years,1,Male Single,None,4,Life Insurance,39,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,2073,100-500 DM,1-4 Years,4,Female Divorced/Married,Co-applicant,2,Real Estate,28,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Delay in Paying,Furniture/Equipment,2333,Unknown/No Savings,<1 Year,4,Male Single,None,2,Life Insurance,29,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,27,Delay in Paying,Car (Used),5965,<100 DM,>7 Years,1,Male Single,None,2,Car/Other,30,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,1262,<100 DM,1-4 Years,3,Male Single,None,2,Car/Other,25,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Car (Used),3378,Unknown/No Savings,1-4 Years,2,Male Single,None,1,Life Insurance,31,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,36,Delay in Paying,Car (New),2225,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,57,Bank,Free,2,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,6,All Credits Paid,Car (New),783,Unknown/No Savings,1-4 Years,1,Male Single,Guarantor,2,Real Estate,26,Stores,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,6468,Unknown/No Savings,Unemployed,2,Male Single,None,1,Unknown Property,52,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,36,Critical Account,TV/Radio,9566,<100 DM,1-4 Years,2,Female Divorced/Married,None,2,Car/Other,31,Stores,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,18,Existing Credits Paid,Car (New),1961,<100 DM,>7 Years,3,Female Divorced/Married,None,2,Car/Other,23,None,Own House,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Critical Account,Furniture/Equipment,6229,<100 DM,<1 Year,4,Female Divorced/Married,Co-applicant,4,Unknown Property,23,None,Rent,2,Unskilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,9,Existing Credits Paid,Business,1391,<100 DM,1-4 Years,2,Male Married/Widowed,None,1,Real Estate,27,Bank,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,15,Critical Account,TV/Radio,1537,Unknown/No Savings,>7 Years,4,Male Single,Guarantor,4,Real Estate,50,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,36,No Credits/All Paid,Business,1953,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,61,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,48,No Credits/All Paid,Business,14421,<100 DM,1-4 Years,2,Male Single,None,2,Car/Other,25,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,3181,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Life Insurance,26,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,27,Existing Credits Paid,Repairs,5190,Unknown/No Savings,>7 Years,4,Male Single,None,4,Life Insurance,48,None,Own House,4,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,2171,<100 DM,<1 Year,2,Female Divorced/Married,None,2,Car/Other,29,Bank,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),1007,>1000 DM,1-4 Years,4,Male Married/Widowed,None,1,Real Estate,22,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Existing Credits Paid,Education,1819,<100 DM,1-4 Years,4,Male Single,None,4,Unknown Property,37,Stores,Free,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,36,Existing Credits Paid,TV/Radio,2394,Unknown/No Savings,1-4 Years,4,Female Divorced/Married,None,4,Car/Other,25,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Existing Credits Paid,Car (Used),8133,<100 DM,1-4 Years,1,Female Divorced/Married,None,2,Life Insurance,30,Bank,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,7,Critical Account,TV/Radio,730,Unknown/No Savings,>7 Years,4,Male Single,None,2,Life Insurance,46,None,Rent,2,Unskilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,8,Critical Account,Others,1164,<100 DM,>7 Years,3,Male Single,None,4,Unknown Property,51,Bank,Free,2,Highly Skilled,2,Has Telephone,Yes,Good Credit
+0 to 200 DM,42,Critical Account,Business,5954,<100 DM,4-7 Years,2,Female Divorced/Married,None,1,Real Estate,41,Bank,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Education,1977,Unknown/No Savings,>7 Years,4,Male Single,None,4,Unknown Property,40,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,12,Critical Account,Car (Used),1526,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,66,None,Free,2,Highly Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,42,Existing Credits Paid,TV/Radio,3965,<100 DM,<1 Year,4,Male Single,None,3,Car/Other,34,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,11,Delay in Paying,TV/Radio,4771,<100 DM,4-7 Years,2,Male Single,None,4,Life Insurance,51,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,54,No Credits/All Paid,Car (Used),9436,Unknown/No Savings,1-4 Years,2,Male Single,None,2,Life Insurance,39,None,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,30,Existing Credits Paid,Furniture/Equipment,3832,<100 DM,<1 Year,2,Male Married/Widowed,None,1,Life Insurance,22,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,5943,Unknown/No Savings,<1 Year,1,Female Divorced/Married,None,1,Car/Other,44,None,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,15,Existing Credits Paid,TV/Radio,1213,500-1000 DM,>7 Years,4,Male Single,None,3,Life Insurance,47,Stores,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Business,1568,100-500 DM,1-4 Years,3,Female Divorced/Married,None,4,Life Insurance,24,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Others,1755,<100 DM,>7 Years,4,Female Divorced/Married,Guarantor,4,Real Estate,58,None,Own House,1,Unskilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,10,Existing Credits Paid,TV/Radio,2315,<100 DM,>7 Years,3,Male Single,None,4,Real Estate,52,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Business,1412,<100 DM,1-4 Years,4,Female Divorced/Married,Guarantor,2,Real Estate,29,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Critical Account,Furniture/Equipment,1295,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Life Insurance,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,36,Existing Credits Paid,Education,12612,100-500 DM,1-4 Years,1,Male Single,None,4,Unknown Property,47,None,Free,1,Skilled,2,Has Telephone,Yes,Bad Credit
+< 0 DM,18,Existing Credits Paid,Car (New),2249,100-500 DM,4-7 Years,4,Male Single,None,3,Car/Other,30,None,Own House,1,Highly Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,12,No Credits/All Paid,Repairs,1108,<100 DM,4-7 Years,4,Male Single,None,3,Real Estate,28,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Critical Account,TV/Radio,618,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,56,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Critical Account,Car (Used),1409,<100 DM,>7 Years,4,Male Single,None,3,Real Estate,54,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,TV/Radio,797,Unknown/No Savings,>7 Years,4,Female Divorced/Married,None,3,Life Insurance,33,Bank,Own House,1,Unskilled,2,No Telephone,Yes,Bad Credit
+>= 200 DM,24,Critical Account,Furniture/Equipment,3617,Unknown/No Savings,>7 Years,4,Male Single,Co-applicant,4,Unknown Property,20,None,Rent,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),1318,>1000 DM,>7 Years,4,Male Single,None,4,Real Estate,54,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,54,No Credits/All Paid,Business,15945,<100 DM,<1 Year,3,Male Single,None,4,Unknown Property,58,None,Rent,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,12,Critical Account,Education,2012,Unknown/No Savings,4-7 Years,4,Female Divorced/Married,None,2,Car/Other,61,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,Business,2622,100-500 DM,1-4 Years,4,Male Single,None,4,Car/Other,34,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,36,Critical Account,TV/Radio,2337,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,36,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,20,Delay in Paying,Car (Used),7057,Unknown/No Savings,4-7 Years,3,Male Single,None,4,Life Insurance,36,Bank,Rent,2,Highly Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (New),1469,100-500 DM,>7 Years,4,Male Married/Widowed,None,4,Real Estate,41,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,36,Existing Credits Paid,TV/Radio,2323,<100 DM,4-7 Years,4,Male Single,None,4,Car/Other,24,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,6,Delay in Paying,TV/Radio,932,<100 DM,1-4 Years,3,Female Divorced/Married,None,2,Real Estate,24,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,Critical Account,Furniture/Equipment,1919,<100 DM,4-7 Years,4,Male Single,None,3,Car/Other,35,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Car (Used),2445,Unknown/No Savings,<1 Year,2,Male Married/Widowed,None,4,Car/Other,26,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,24,Critical Account,Others,11938,<100 DM,1-4 Years,2,Male Single,Co-applicant,3,Car/Other,39,None,Own House,2,Highly Skilled,2,Has Telephone,Yes,Bad Credit
+No Checking Account,18,All Credits Paid,Car (New),6458,<100 DM,>7 Years,2,Male Single,None,4,Unknown Property,39,Bank,Own House,2,Highly Skilled,2,Has Telephone,Yes,Bad Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),6078,<100 DM,4-7 Years,2,Male Single,None,2,Car/Other,32,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,7721,Unknown/No Savings,<1 Year,1,Female Divorced/Married,None,2,Life Insurance,30,None,Own House,1,Skilled,1,Has Telephone,No,Good Credit
+0 to 200 DM,14,Existing Credits Paid,Business,1410,500-1000 DM,>7 Years,1,Male Married/Widowed,None,2,Real Estate,35,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,6,Delay in Paying,Business,1449,100-500 DM,>7 Years,1,Male Divorced/Separated,None,2,Car/Other,31,Bank,Own House,2,Skilled,2,No Telephone,Yes,Good Credit
+>= 200 DM,15,Existing Credits Paid,Education,392,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Life Insurance,23,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,Car (New),6260,<100 DM,4-7 Years,3,Male Single,None,3,Real Estate,28,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Critical Account,Car (New),7855,<100 DM,1-4 Years,4,Female Divorced/Married,None,2,Real Estate,25,Stores,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,TV/Radio,1680,500-1000 DM,>7 Years,3,Male Married/Widowed,None,1,Real Estate,35,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,48,Critical Account,TV/Radio,3578,Unknown/No Savings,>7 Years,4,Male Single,None,1,Real Estate,47,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,42,Existing Credits Paid,TV/Radio,7174,Unknown/No Savings,4-7 Years,4,Female Divorced/Married,None,3,Car/Other,30,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,10,Critical Account,Furniture/Equipment,2132,Unknown/No Savings,<1 Year,2,Female Divorced/Married,Co-applicant,3,Real Estate,27,None,Rent,2,Skilled,1,No Telephone,No,Good Credit
+< 0 DM,33,Critical Account,Furniture/Equipment,4281,500-1000 DM,1-4 Years,1,Female Divorced/Married,None,4,Car/Other,23,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,12,Critical Account,Car (New),2366,500-1000 DM,4-7 Years,3,Male Divorced/Separated,None,3,Car/Other,36,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,21,Existing Credits Paid,TV/Radio,1835,<100 DM,1-4 Years,3,Female Divorced/Married,None,2,Real Estate,25,None,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Car (Used),3868,<100 DM,>7 Years,4,Female Divorced/Married,None,2,Car/Other,41,None,Rent,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Furniture/Equipment,1768,<100 DM,1-4 Years,3,Male Single,None,2,Real Estate,24,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,10,Critical Account,Car (New),781,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,63,None,Free,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,Furniture/Equipment,1924,Unknown/No Savings,<1 Year,4,Female Divorced/Married,None,3,Real Estate,27,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,12,Critical Account,Car (New),2121,<100 DM,1-4 Years,4,Male Single,None,2,Life Insurance,30,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,TV/Radio,701,<100 DM,1-4 Years,4,Male Married/Widowed,None,2,Real Estate,40,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Repairs,639,<100 DM,1-4 Years,4,Male Single,None,2,Car/Other,30,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,12,Critical Account,Car (Used),1860,<100 DM,Unemployed,4,Male Single,None,2,Car/Other,34,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Critical Account,Car (New),3499,<100 DM,1-4 Years,3,Female Divorced/Married,Co-applicant,2,Real Estate,29,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,48,Existing Credits Paid,Car (New),8487,Unknown/No Savings,4-7 Years,1,Female Divorced/Married,None,2,Car/Other,24,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Delay in Paying,Education,6887,<100 DM,1-4 Years,4,Male Single,None,3,Life Insurance,29,Stores,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,15,Existing Credits Paid,Furniture/Equipment,2708,<100 DM,<1 Year,2,Male Single,None,3,Life Insurance,27,Bank,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Furniture/Equipment,1984,<100 DM,1-4 Years,4,Male Single,None,4,Unknown Property,47,Bank,Free,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,60,Existing Credits Paid,TV/Radio,10144,100-500 DM,4-7 Years,2,Female Divorced/Married,None,4,Real Estate,21,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,TV/Radio,1240,Unknown/No Savings,>7 Years,4,Female Divorced/Married,None,2,Real Estate,38,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,27,Delay in Paying,Car (Used),8613,>1000 DM,1-4 Years,2,Male Single,None,2,Car/Other,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,766,500-1000 DM,1-4 Years,4,Male Single,None,3,Real Estate,66,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,15,Critical Account,TV/Radio,2728,Unknown/No Savings,4-7 Years,4,Male Single,Guarantor,2,Real Estate,35,Bank,Own House,3,Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,12,Existing Credits Paid,TV/Radio,1881,<100 DM,1-4 Years,2,Female Divorced/Married,None,2,Car/Other,44,None,Rent,1,Unskilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,6,Existing Credits Paid,Car (New),709,>1000 DM,<1 Year,2,Male Married/Widowed,None,2,Real Estate,27,None,Own House,1,Unemployed,1,No Telephone,No,Good Credit
+0 to 200 DM,36,Existing Credits Paid,TV/Radio,4795,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Unknown Property,30,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,27,Existing Credits Paid,TV/Radio,3416,<100 DM,1-4 Years,3,Male Single,None,2,Car/Other,27,None,Own House,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Furniture/Equipment,2462,<100 DM,1-4 Years,2,Male Single,None,2,Car/Other,22,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,21,Critical Account,Furniture/Equipment,2288,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Life Insurance,23,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,48,All Credits Paid,Business,3566,100-500 DM,4-7 Years,4,Male Single,None,2,Car/Other,30,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,6,Critical Account,Car (New),860,<100 DM,>7 Years,1,Female Divorced/Married,None,4,Unknown Property,39,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Car (New),682,100-500 DM,4-7 Years,4,Female Divorced/Married,None,3,Car/Other,51,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,36,Critical Account,Furniture/Equipment,5371,<100 DM,1-4 Years,3,Male Single,Guarantor,2,Life Insurance,28,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,TV/Radio,1582,>1000 DM,>7 Years,4,Male Single,None,4,Car/Other,46,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,6,Existing Credits Paid,TV/Radio,1346,100-500 DM,>7 Years,2,Male Single,None,4,Unknown Property,42,Bank,Free,1,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,10,Existing Credits Paid,TV/Radio,1924,<100 DM,1-4 Years,1,Male Single,None,4,Life Insurance,38,None,Own House,1,Skilled,1,Has Telephone,No,Good Credit
+>= 200 DM,36,Existing Credits Paid,TV/Radio,5848,<100 DM,1-4 Years,4,Male Single,None,1,Car/Other,24,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Critical Account,Car (Used),7758,>1000 DM,>7 Years,2,Female Divorced/Married,None,4,Unknown Property,29,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Delay in Paying,Business,6967,100-500 DM,4-7 Years,4,Male Single,None,4,Car/Other,36,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,1282,<100 DM,1-4 Years,2,Female Divorced/Married,None,4,Car/Other,20,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,9,Critical Account,Repairs,1288,100-500 DM,>7 Years,3,Male Single,Guarantor,4,Real Estate,48,None,Own House,2,Skilled,2,No Telephone,No,Good Credit
+< 0 DM,12,All Credits Paid,Retraining,339,<100 DM,>7 Years,4,Male Married/Widowed,None,1,Car/Other,45,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,Car (New),3512,100-500 DM,4-7 Years,2,Male Single,None,3,Car/Other,38,Bank,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,6,Critical Account,TV/Radio,1898,Unknown/No Savings,1-4 Years,1,Male Single,None,2,Real Estate,34,None,Own House,2,Unskilled,2,No Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,TV/Radio,2872,100-500 DM,>7 Years,3,Male Single,None,4,Real Estate,36,None,Own House,1,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,Car (New),1055,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Life Insurance,30,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Existing Credits Paid,Domestic Appliances,1262,500-1000 DM,4-7 Years,4,Male Single,None,3,Life Insurance,36,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,10,Existing Credits Paid,Car (New),7308,<100 DM,Unemployed,2,Male Single,None,4,Unknown Property,70,Bank,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,36,Existing Credits Paid,Car (New),909,500-1000 DM,>7 Years,4,Male Single,None,4,Life Insurance,36,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,6,Existing Credits Paid,Furniture/Equipment,2978,500-1000 DM,1-4 Years,1,Male Single,None,2,Car/Other,32,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Furniture/Equipment,1131,<100 DM,Unemployed,4,Female Divorced/Married,None,2,Car/Other,33,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,11,Existing Credits Paid,Furniture/Equipment,1577,>1000 DM,<1 Year,4,Female Divorced/Married,None,1,Real Estate,20,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Furniture/Equipment,3972,<100 DM,4-7 Years,2,Female Divorced/Married,None,4,Life Insurance,25,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,24,Critical Account,Business,1935,<100 DM,>7 Years,4,Male Divorced/Separated,None,4,Real Estate,31,None,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,15,No Credits/All Paid,Car (New),950,<100 DM,>7 Years,4,Male Single,None,3,Car/Other,33,None,Rent,2,Skilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Furniture/Equipment,763,<100 DM,1-4 Years,4,Female Divorced/Married,None,1,Real Estate,26,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,24,Delay in Paying,Furniture/Equipment,2064,<100 DM,Unemployed,3,Female Divorced/Married,None,2,Life Insurance,34,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,8,Existing Credits Paid,TV/Radio,1414,<100 DM,1-4 Years,4,Male Single,Guarantor,2,Real Estate,33,None,Own House,1,Skilled,1,No Telephone,No,Good Credit
+< 0 DM,21,Delay in Paying,Education,3414,<100 DM,<1 Year,2,Male Single,None,1,Life Insurance,26,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,30,All Credits Paid,Car (Used),7485,Unknown/No Savings,Unemployed,4,Female Divorced/Married,None,1,Real Estate,53,Bank,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,2577,<100 DM,1-4 Years,2,Male Divorced/Separated,None,1,Car/Other,42,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,6,Critical Account,TV/Radio,338,500-1000 DM,>7 Years,4,Male Single,None,4,Car/Other,52,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,1963,<100 DM,4-7 Years,4,Male Single,None,2,Car/Other,31,None,Rent,2,Highly Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,21,Critical Account,Car (New),571,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,65,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Delay in Paying,Business,9572,<100 DM,<1 Year,1,Male Divorced/Separated,None,1,Car/Other,28,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,36,Delay in Paying,Business,4455,<100 DM,1-4 Years,2,Male Divorced/Separated,None,2,Real Estate,30,Stores,Own House,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,21,All Credits Paid,Car (New),1647,Unknown/No Savings,1-4 Years,4,Male Single,None,2,Life Insurance,40,None,Own House,2,Unskilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Furniture/Equipment,3777,>1000 DM,1-4 Years,4,Male Single,None,4,Real Estate,50,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Critical Account,Car (New),884,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,36,Bank,Own House,1,Skilled,2,Has Telephone,Yes,Bad Credit
+No Checking Account,15,Critical Account,TV/Radio,1360,<100 DM,1-4 Years,4,Male Single,None,2,Life Insurance,31,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,All Credits Paid,Car (Used),5129,<100 DM,>7 Years,2,Female Divorced/Married,None,4,Unknown Property,74,Bank,Free,1,Highly Skilled,2,Has Telephone,Yes,Bad Credit
+0 to 200 DM,16,Critical Account,Car (New),1175,<100 DM,Unemployed,2,Male Single,None,3,Car/Other,68,None,Free,3,Unemployed,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,TV/Radio,674,100-500 DM,4-7 Years,4,Male Married/Widowed,None,1,Life Insurance,20,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,18,No Credits/All Paid,Furniture/Equipment,3244,<100 DM,1-4 Years,1,Female Divorced/Married,None,4,Car/Other,33,Bank,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Business,4591,>1000 DM,1-4 Years,2,Male Single,None,3,Life Insurance,54,None,Own House,3,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,48,No Credits/All Paid,Business,3844,100-500 DM,4-7 Years,4,Male Single,None,4,Unknown Property,34,None,Free,1,Unskilled,2,No Telephone,Yes,Bad Credit
+0 to 200 DM,27,Existing Credits Paid,Business,3915,<100 DM,1-4 Years,4,Male Single,None,2,Car/Other,36,None,Own House,1,Skilled,2,Has Telephone,Yes,Bad Credit
+No Checking Account,6,Existing Credits Paid,TV/Radio,2108,<100 DM,4-7 Years,2,Male Married/Widowed,None,2,Real Estate,29,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,45,Existing Credits Paid,TV/Radio,3031,100-500 DM,1-4 Years,4,Male Single,Guarantor,4,Life Insurance,21,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,9,Critical Account,Education,1501,<100 DM,>7 Years,2,Female Divorced/Married,None,3,Car/Other,34,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,6,Critical Account,TV/Radio,1382,<100 DM,1-4 Years,1,Female Divorced/Married,None,1,Car/Other,28,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Furniture/Equipment,951,100-500 DM,<1 Year,4,Female Divorced/Married,None,4,Car/Other,27,Bank,Rent,4,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,24,Existing Credits Paid,Car (Used),2760,Unknown/No Savings,>7 Years,4,Male Single,None,4,Unknown Property,36,Bank,Free,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Delay in Paying,Furniture/Equipment,4297,<100 DM,>7 Years,4,Male Divorced/Separated,None,3,Unknown Property,40,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,9,Critical Account,Education,936,500-1000 DM,>7 Years,4,Male Single,None,2,Car/Other,52,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Car (New),1168,<100 DM,1-4 Years,4,Male Married/Widowed,None,3,Real Estate,27,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,27,Delay in Paying,Business,5117,<100 DM,4-7 Years,3,Male Single,None,4,Car/Other,26,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Retraining,902,<100 DM,4-7 Years,4,Male Married/Widowed,None,4,Life Insurance,21,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Critical Account,Car (New),1495,<100 DM,>7 Years,4,Male Single,None,1,Real Estate,38,None,Own House,2,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,30,Critical Account,Car (Used),10623,<100 DM,>7 Years,3,Male Single,None,4,Unknown Property,38,None,Free,3,Highly Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Furniture/Equipment,1935,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,43,None,Own House,3,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Critical Account,Domestic Appliances,1424,<100 DM,4-7 Years,4,Male Single,None,3,Life Insurance,26,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Business,6568,<100 DM,1-4 Years,2,Male Married/Widowed,None,2,Car/Other,21,Stores,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Car (Used),1413,>1000 DM,4-7 Years,3,Male Single,None,2,Life Insurance,55,None,Own House,1,Skilled,1,No Telephone,No,Good Credit
+No Checking Account,9,Critical Account,TV/Radio,3074,Unknown/No Savings,1-4 Years,1,Male Single,None,2,Real Estate,33,None,Own House,2,Skilled,2,No Telephone,Yes,Good Credit
+No Checking Account,36,Existing Credits Paid,TV/Radio,3835,Unknown/No Savings,>7 Years,2,Female Divorced/Married,None,4,Real Estate,45,None,Own House,1,Unskilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,27,No Credits/All Paid,Business,5293,<100 DM,Unemployed,2,Male Single,None,4,Life Insurance,50,Stores,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+>= 200 DM,30,Delay in Paying,Business,1908,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,66,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,36,Critical Account,TV/Radio,3342,Unknown/No Savings,>7 Years,4,Male Single,None,2,Car/Other,51,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,6,Critical Account,Retraining,932,Unknown/No Savings,4-7 Years,1,Female Divorced/Married,None,3,Life Insurance,39,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,No Credits/All Paid,Business,3104,<100 DM,4-7 Years,3,Male Single,None,1,Life Insurance,31,Bank,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,36,Existing Credits Paid,TV/Radio,3913,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,23,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,3021,<100 DM,1-4 Years,2,Male Divorced/Separated,None,2,Real Estate,24,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,10,Existing Credits Paid,Car (New),1364,<100 DM,1-4 Years,2,Female Divorced/Married,None,4,Car/Other,64,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,625,<100 DM,<1 Year,4,Male Married/Widowed,Guarantor,1,Real Estate,26,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Education,1200,Unknown/No Savings,1-4 Years,4,Female Divorced/Married,None,4,Life Insurance,23,Bank,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,707,<100 DM,1-4 Years,4,Male Single,None,2,Real Estate,30,Bank,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Delay in Paying,Business,2978,Unknown/No Savings,1-4 Years,4,Male Single,None,4,Real Estate,32,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,15,Existing Credits Paid,Car (Used),4657,<100 DM,1-4 Years,3,Male Single,None,2,Car/Other,30,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,36,No Credits/All Paid,Repairs,2613,<100 DM,1-4 Years,4,Male Single,None,2,Car/Other,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,48,Existing Credits Paid,TV/Radio,10961,>1000 DM,4-7 Years,1,Male Single,Co-applicant,2,Unknown Property,27,Bank,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,7865,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,53,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,9,Existing Credits Paid,TV/Radio,1478,<100 DM,4-7 Years,4,Male Single,None,2,Car/Other,22,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,3149,<100 DM,<1 Year,4,Male Single,None,1,Unknown Property,22,Bank,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,36,Existing Credits Paid,TV/Radio,4210,<100 DM,1-4 Years,4,Male Single,None,2,Car/Other,26,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,9,Existing Credits Paid,Car (New),2507,500-1000 DM,>7 Years,2,Male Single,None,4,Unknown Property,51,None,Free,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,2141,100-500 DM,4-7 Years,3,Male Single,None,1,Unknown Property,35,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,TV/Radio,866,<100 DM,1-4 Years,4,Male Married/Widowed,Guarantor,2,Real Estate,25,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,4,Critical Account,TV/Radio,1544,<100 DM,4-7 Years,2,Male Single,None,1,Real Estate,42,None,Own House,3,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,TV/Radio,1823,<100 DM,Unemployed,4,Male Single,None,2,Car/Other,30,Stores,Own House,1,Highly Skilled,2,No Telephone,Yes,Bad Credit
+0 to 200 DM,6,Existing Credits Paid,Car (New),14555,Unknown/No Savings,Unemployed,1,Male Single,None,2,Life Insurance,23,None,Own House,1,Unemployed,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,21,Existing Credits Paid,Business,2767,100-500 DM,>7 Years,4,Male Divorced/Separated,None,2,Car/Other,61,Bank,Rent,2,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Critical Account,TV/Radio,1291,<100 DM,1-4 Years,4,Female Divorced/Married,None,2,Life Insurance,35,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,30,Existing Credits Paid,TV/Radio,2522,<100 DM,>7 Years,1,Male Single,Guarantor,3,Life Insurance,39,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Car (New),915,Unknown/No Savings,>7 Years,4,Female Divorced/Married,None,2,Car/Other,29,Bank,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,6,Existing Credits Paid,TV/Radio,1595,<100 DM,4-7 Years,3,Male Single,None,2,Life Insurance,51,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,48,No Credits/All Paid,Car (Used),4605,<100 DM,>7 Years,3,Male Single,None,4,Unknown Property,24,None,Free,2,Skilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,12,Critical Account,Business,1185,<100 DM,1-4 Years,3,Female Divorced/Married,None,2,Real Estate,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,All Credits Paid,Retraining,3447,500-1000 DM,1-4 Years,4,Female Divorced/Married,None,3,Real Estate,35,None,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Business,1258,<100 DM,4-7 Years,4,Male Single,None,1,Real Estate,25,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,TV/Radio,717,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,52,None,Own House,3,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,6,No Credits/All Paid,Car (New),1204,100-500 DM,1-4 Years,4,Male Single,None,1,Unknown Property,35,Bank,Rent,1,Skilled,1,No Telephone,No,Good Credit
+>= 200 DM,24,Existing Credits Paid,Furniture/Equipment,1925,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,26,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,TV/Radio,433,<100 DM,Unemployed,3,Female Divorced/Married,Co-applicant,4,Real Estate,22,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,6,Critical Account,Car (New),666,>1000 DM,4-7 Years,3,Female Divorced/Married,None,4,Real Estate,39,None,Own House,2,Unskilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,12,Existing Credits Paid,Furniture/Equipment,2251,<100 DM,1-4 Years,1,Female Divorced/Married,None,2,Car/Other,46,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,30,Existing Credits Paid,Car (New),2150,<100 DM,1-4 Years,4,Female Divorced/Married,Guarantor,2,Unknown Property,24,Bank,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Delay in Paying,Furniture/Equipment,4151,100-500 DM,1-4 Years,2,Male Single,None,3,Life Insurance,35,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,Existing Credits Paid,Furniture/Equipment,2030,Unknown/No Savings,4-7 Years,2,Male Single,None,1,Car/Other,24,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,60,Delay in Paying,TV/Radio,7418,Unknown/No Savings,1-4 Years,1,Male Single,None,1,Real Estate,27,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,TV/Radio,2684,<100 DM,1-4 Years,4,Male Single,None,2,Real Estate,35,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,All Credits Paid,TV/Radio,2149,<100 DM,1-4 Years,4,Male Divorced/Separated,None,1,Unknown Property,29,None,Free,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,15,Existing Credits Paid,Car (Used),3812,100-500 DM,<1 Year,1,Female Divorced/Married,None,4,Car/Other,23,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,11,Critical Account,TV/Radio,1154,100-500 DM,Unemployed,4,Female Divorced/Married,None,4,Real Estate,57,None,Own House,3,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,1657,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,27,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,TV/Radio,1603,<100 DM,>7 Years,4,Female Divorced/Married,None,4,Car/Other,55,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Critical Account,Car (New),5302,<100 DM,>7 Years,2,Male Single,None,4,Unknown Property,36,None,Free,3,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Education,2748,<100 DM,>7 Years,2,Female Divorced/Married,None,4,Unknown Property,57,Bank,Free,3,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,10,Critical Account,Car (New),1231,<100 DM,>7 Years,3,Male Single,None,4,Real Estate,32,None,Own House,2,Unskilled,2,No Telephone,No,Good Credit
+0 to 200 DM,15,Existing Credits Paid,TV/Radio,802,<100 DM,>7 Years,4,Male Single,None,3,Car/Other,37,None,Own House,1,Skilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,36,Critical Account,Business,6304,Unknown/No Savings,>7 Years,4,Male Single,None,4,Real Estate,36,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,1533,<100 DM,<1 Year,4,Female Divorced/Married,None,3,Car/Other,38,Stores,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,14,Existing Credits Paid,Car (New),8978,<100 DM,>7 Years,1,Male Divorced/Separated,None,4,Life Insurance,45,None,Own House,1,Highly Skilled,1,Has Telephone,No,Bad Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,999,Unknown/No Savings,>7 Years,4,Male Single,None,2,Car/Other,25,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Car (New),2662,Unknown/No Savings,4-7 Years,4,Male Single,None,3,Life Insurance,32,None,Own House,1,Skilled,1,No Telephone,No,Good Credit
+No Checking Account,12,Critical Account,Furniture/Equipment,1402,500-1000 DM,4-7 Years,3,Female Divorced/Married,None,4,Car/Other,37,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,48,All Credits Paid,Car (New),12169,Unknown/No Savings,Unemployed,4,Male Single,Co-applicant,4,Unknown Property,36,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,48,Existing Credits Paid,TV/Radio,3060,<100 DM,4-7 Years,4,Male Single,None,4,Real Estate,28,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,30,Existing Credits Paid,Repairs,11998,<100 DM,<1 Year,1,Male Divorced/Separated,None,1,Unknown Property,34,None,Own House,1,Unskilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,9,Existing Credits Paid,TV/Radio,2697,<100 DM,1-4 Years,1,Male Single,None,2,Real Estate,32,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,TV/Radio,2404,<100 DM,1-4 Years,2,Female Divorced/Married,None,2,Car/Other,26,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,1262,Unknown/No Savings,>7 Years,2,Male Divorced/Separated,None,4,Life Insurance,49,None,Own House,1,Unskilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,6,Existing Credits Paid,Furniture/Equipment,4611,<100 DM,<1 Year,1,Female Divorced/Married,None,4,Life Insurance,32,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,1901,100-500 DM,1-4 Years,4,Male Single,None,4,Car/Other,29,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,15,Critical Account,Car (Used),3368,>1000 DM,>7 Years,3,Male Single,None,4,Unknown Property,23,None,Rent,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Furniture/Equipment,1574,<100 DM,1-4 Years,4,Male Single,None,2,Real Estate,50,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,18,All Credits Paid,TV/Radio,1445,Unknown/No Savings,4-7 Years,4,Male Single,None,4,Car/Other,49,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Critical Account,Furniture/Equipment,1520,Unknown/No Savings,>7 Years,4,Male Single,None,4,Life Insurance,63,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Critical Account,Car (New),3878,100-500 DM,<1 Year,4,Male Divorced/Separated,None,2,Car/Other,37,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,47,Existing Credits Paid,Car (New),10722,<100 DM,<1 Year,1,Female Divorced/Married,None,1,Real Estate,35,None,Own House,1,Unskilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,48,Existing Credits Paid,Car (Used),4788,<100 DM,4-7 Years,4,Male Single,None,3,Life Insurance,26,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,48,Delay in Paying,Others,7582,100-500 DM,Unemployed,2,Male Single,None,4,Unknown Property,31,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,1092,<100 DM,1-4 Years,4,Female Divorced/Married,Guarantor,4,Real Estate,49,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,Delay in Paying,TV/Radio,1024,<100 DM,<1 Year,4,Male Married/Widowed,None,4,Real Estate,48,Stores,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Business,1076,<100 DM,1-4 Years,2,Male Married/Widowed,None,2,Real Estate,26,None,Own House,1,Skilled,1,Has Telephone,No,Good Credit
+0 to 200 DM,36,Existing Credits Paid,Car (Used),9398,<100 DM,<1 Year,1,Male Married/Widowed,None,4,Car/Other,28,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,24,Critical Account,Car (Used),6419,<100 DM,>7 Years,2,Female Divorced/Married,None,4,Unknown Property,44,None,Free,2,Highly Skilled,2,Has Telephone,Yes,Good Credit
+>= 200 DM,42,Critical Account,Car (Used),4796,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,56,None,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,48,Critical Account,Business,7629,Unknown/No Savings,>7 Years,4,Male Divorced/Separated,None,2,Car/Other,46,Bank,Own House,2,Highly Skilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,48,Existing Credits Paid,Furniture/Equipment,9960,<100 DM,<1 Year,1,Female Divorced/Married,None,2,Car/Other,26,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Car (Used),4675,Unknown/No Savings,<1 Year,1,Female Divorced/Married,None,4,Car/Other,20,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,10,Existing Credits Paid,Car (New),1287,Unknown/No Savings,>7 Years,4,Male Single,Co-applicant,2,Life Insurance,45,None,Own House,1,Unskilled,1,No Telephone,No,Good Credit
+No Checking Account,18,Existing Credits Paid,Furniture/Equipment,2515,<100 DM,1-4 Years,3,Male Single,None,4,Real Estate,43,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,21,Critical Account,Furniture/Equipment,2745,>1000 DM,4-7 Years,3,Male Single,None,2,Car/Other,32,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,6,Existing Credits Paid,Car (New),672,<100 DM,Unemployed,1,Female Divorced/Married,None,4,Real Estate,54,None,Own House,1,Unemployed,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,36,No Credits/All Paid,TV/Radio,3804,<100 DM,1-4 Years,4,Female Divorced/Married,None,1,Car/Other,42,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+>= 200 DM,24,Critical Account,Car (New),1344,Unknown/No Savings,4-7 Years,4,Male Single,None,2,Real Estate,37,Bank,Own House,2,Unskilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,10,Critical Account,Car (New),1038,<100 DM,4-7 Years,4,Male Single,Co-applicant,3,Life Insurance,49,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,48,Critical Account,Car (New),10127,500-1000 DM,1-4 Years,2,Male Single,None,2,Unknown Property,44,Bank,Free,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,6,Existing Credits Paid,Furniture/Equipment,1543,>1000 DM,1-4 Years,4,Male Divorced/Separated,None,2,Real Estate,33,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,30,Existing Credits Paid,Car (Used),4811,Unknown/No Savings,4-7 Years,2,Female Divorced/Married,None,4,Life Insurance,24,Stores,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,TV/Radio,727,100-500 DM,<1 Year,4,Male Married/Widowed,None,3,Unknown Property,33,None,Own House,1,Unskilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,8,Existing Credits Paid,Furniture/Equipment,1237,<100 DM,1-4 Years,3,Female Divorced/Married,None,4,Real Estate,24,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,9,Existing Credits Paid,Car (New),276,<100 DM,1-4 Years,4,Male Married/Widowed,None,4,Real Estate,22,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,48,Existing Credits Paid,Others,5381,Unknown/No Savings,Unemployed,3,Male Single,None,4,Unknown Property,40,Bank,Free,1,Unemployed,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Furniture/Equipment,5511,100-500 DM,1-4 Years,4,Male Single,None,1,Car/Other,25,Stores,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,24,Existing Credits Paid,Furniture/Equipment,3749,<100 DM,<1 Year,2,Female Divorced/Married,None,4,Car/Other,26,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),685,<100 DM,4-7 Years,2,Male Married/Widowed,None,3,Car/Other,25,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,4,Existing Credits Paid,Car (New),1494,Unknown/No Savings,<1 Year,1,Male Single,None,2,Real Estate,29,None,Own House,1,Unskilled,2,No Telephone,No,Good Credit
+< 0 DM,36,All Credits Paid,Furniture/Equipment,2746,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,31,Bank,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,708,<100 DM,1-4 Years,2,Male Single,Guarantor,3,Life Insurance,38,None,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,Furniture/Equipment,4351,Unknown/No Savings,1-4 Years,1,Female Divorced/Married,None,4,Life Insurance,48,None,Own House,1,Unskilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Education,701,<100 DM,1-4 Years,4,Male Single,None,2,Car/Other,32,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,15,Delay in Paying,Furniture/Equipment,3643,<100 DM,>7 Years,1,Female Divorced/Married,None,4,Life Insurance,27,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,30,Critical Account,Car (New),4249,<100 DM,Unemployed,4,Male Married/Widowed,None,2,Car/Other,28,None,Own House,2,Highly Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,TV/Radio,1938,<100 DM,<1 Year,4,Male Divorced/Separated,None,3,Life Insurance,32,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Car (Used),2910,<100 DM,4-7 Years,2,Male Single,None,1,Unknown Property,34,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Furniture/Equipment,2659,>1000 DM,1-4 Years,4,Male Single,None,2,Car/Other,28,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,Car (New),1028,<100 DM,1-4 Years,4,Female Divorced/Married,None,3,Real Estate,36,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,8,Critical Account,Car (New),3398,<100 DM,4-7 Years,1,Male Single,None,4,Real Estate,39,None,Own House,2,Unskilled,1,No Telephone,No,Good Credit
+No Checking Account,12,Critical Account,Furniture/Equipment,5801,Unknown/No Savings,>7 Years,2,Male Single,None,4,Life Insurance,49,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (New),1525,>1000 DM,4-7 Years,4,Female Divorced/Married,None,3,Car/Other,34,None,Own House,1,Skilled,2,Has Telephone,Yes,Good Credit
+>= 200 DM,36,Existing Credits Paid,TV/Radio,4473,<100 DM,>7 Years,4,Male Single,None,2,Car/Other,31,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,6,Existing Credits Paid,TV/Radio,1068,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,28,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,24,Critical Account,Car (Used),6615,<100 DM,Unemployed,2,Male Single,None,4,Unknown Property,75,None,Free,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,Education,1864,100-500 DM,1-4 Years,4,Female Divorced/Married,None,2,Real Estate,30,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,60,Existing Credits Paid,Car (New),7408,100-500 DM,<1 Year,4,Female Divorced/Married,None,2,Life Insurance,24,None,Own House,1,Highly Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,48,Critical Account,Car (Used),11590,100-500 DM,1-4 Years,2,Female Divorced/Married,None,4,Car/Other,24,Bank,Rent,2,Unskilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,No Credits/All Paid,Furniture/Equipment,4110,<100 DM,>7 Years,3,Male Single,None,4,Unknown Property,23,Bank,Rent,2,Skilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,6,Critical Account,Furniture/Equipment,3384,<100 DM,1-4 Years,1,Male Divorced/Separated,None,4,Real Estate,44,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,13,Existing Credits Paid,TV/Radio,2101,<100 DM,<1 Year,2,Female Divorced/Married,Guarantor,4,Life Insurance,23,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,15,Existing Credits Paid,Domestic Appliances,1275,Unknown/No Savings,1-4 Years,4,Female Divorced/Married,None,2,Car/Other,24,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,4169,<100 DM,1-4 Years,4,Male Single,None,4,Life Insurance,28,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,10,Existing Credits Paid,Furniture/Equipment,1521,<100 DM,1-4 Years,4,Male Divorced/Separated,None,2,Car/Other,31,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Critical Account,Education,5743,<100 DM,<1 Year,2,Female Divorced/Married,None,4,Unknown Property,24,None,Free,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,21,Existing Credits Paid,Furniture/Equipment,3599,<100 DM,4-7 Years,1,Female Divorced/Married,None,4,Car/Other,26,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,TV/Radio,3213,500-1000 DM,<1 Year,1,Male Married/Widowed,None,3,Real Estate,25,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,Business,4439,<100 DM,>7 Years,1,Male Single,Co-applicant,1,Real Estate,33,Bank,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,10,Existing Credits Paid,Car (New),3949,<100 DM,<1 Year,1,Male Single,Guarantor,1,Life Insurance,37,None,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+No Checking Account,15,Critical Account,TV/Radio,1459,<100 DM,1-4 Years,4,Female Divorced/Married,None,2,Car/Other,43,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,13,Critical Account,TV/Radio,882,<100 DM,<1 Year,4,Male Single,Guarantor,4,Real Estate,23,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,TV/Radio,3758,500-1000 DM,Unemployed,1,Female Divorced/Married,None,4,Unknown Property,23,None,Rent,1,Unemployed,1,No Telephone,Yes,Good Credit
+No Checking Account,6,Delay in Paying,Business,1743,100-500 DM,1-4 Years,1,Male Single,None,2,Real Estate,34,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,Critical Account,Education,1136,>1000 DM,>7 Years,4,Male Single,None,3,Unknown Property,32,None,Free,2,Skilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,9,Existing Credits Paid,Domestic Appliances,1236,<100 DM,<1 Year,1,Female Divorced/Married,None,4,Real Estate,23,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,9,Existing Credits Paid,Furniture/Equipment,959,<100 DM,1-4 Years,1,Female Divorced/Married,None,2,Car/Other,29,None,Own House,1,Skilled,1,No Telephone,No,Bad Credit
+No Checking Account,18,Critical Account,Car (Used),3229,Unknown/No Savings,Unemployed,2,Male Single,None,4,Unknown Property,38,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,No Credits/All Paid,TV/Radio,6199,<100 DM,1-4 Years,4,Male Single,None,2,Life Insurance,28,None,Rent,2,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,10,Existing Credits Paid,Education,727,500-1000 DM,>7 Years,4,Male Single,None,4,Unknown Property,46,None,Free,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,Car (New),1246,<100 DM,<1 Year,4,Male Single,None,2,Real Estate,23,Stores,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Critical Account,TV/Radio,2331,Unknown/No Savings,>7 Years,1,Male Single,Co-applicant,4,Real Estate,49,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,36,Delay in Paying,TV/Radio,4463,<100 DM,1-4 Years,4,Male Single,None,2,Car/Other,26,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,776,<100 DM,1-4 Years,4,Male Married/Widowed,None,2,Real Estate,28,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,30,Existing Credits Paid,Furniture/Equipment,2406,<100 DM,4-7 Years,4,Female Divorced/Married,None,4,Real Estate,23,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,18,Existing Credits Paid,Education,1239,Unknown/No Savings,1-4 Years,4,Male Single,None,4,Unknown Property,61,None,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,12,Existing Credits Paid,TV/Radio,3399,Unknown/No Savings,>7 Years,2,Male Single,None,3,Car/Other,37,None,Own House,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,12,Delay in Paying,Car (New),2247,<100 DM,1-4 Years,2,Female Divorced/Married,None,2,Car/Other,36,Stores,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,6,Existing Credits Paid,Furniture/Equipment,1766,<100 DM,1-4 Years,1,Male Married/Widowed,None,2,Life Insurance,21,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Furniture/Equipment,2473,<100 DM,Unemployed,4,Male Single,None,1,Car/Other,25,None,Own House,1,Unemployed,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Business,1542,<100 DM,4-7 Years,2,Male Single,None,4,Car/Other,36,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,Car (Used),3850,<100 DM,4-7 Years,3,Male Single,None,1,Car/Other,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Furniture/Equipment,3650,<100 DM,<1 Year,1,Female Divorced/Married,None,4,Car/Other,22,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Furniture/Equipment,3446,<100 DM,>7 Years,4,Male Single,None,2,Car/Other,42,None,Own House,1,Skilled,2,No Telephone,Yes,Bad Credit
+0 to 200 DM,18,Existing Credits Paid,Furniture/Equipment,3001,<100 DM,4-7 Years,2,Female Divorced/Married,None,4,Real Estate,40,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Existing Credits Paid,Car (New),3079,Unknown/No Savings,1-4 Years,4,Male Single,None,4,Real Estate,36,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,TV/Radio,6070,<100 DM,>7 Years,3,Male Single,None,4,Car/Other,33,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,10,Critical Account,Furniture/Equipment,2146,<100 DM,<1 Year,1,Female Divorced/Married,None,3,Real Estate,23,None,Rent,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,60,Critical Account,Car (New),13756,Unknown/No Savings,>7 Years,2,Male Single,None,4,Unknown Property,63,Bank,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,60,All Credits Paid,Others,14782,100-500 DM,>7 Years,3,Female Divorced/Married,None,4,Unknown Property,60,Bank,Free,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,48,All Credits Paid,Business,7685,<100 DM,4-7 Years,2,Female Divorced/Married,Guarantor,4,Car/Other,37,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,18,Delay in Paying,TV/Radio,2320,<100 DM,Unemployed,2,Male Married/Widowed,None,3,Real Estate,34,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,7,Delay in Paying,TV/Radio,846,Unknown/No Savings,>7 Years,3,Male Single,None,4,Unknown Property,36,None,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,36,Existing Credits Paid,Car (New),14318,<100 DM,>7 Years,4,Male Single,None,2,Unknown Property,57,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,6,Critical Account,Car (New),362,100-500 DM,1-4 Years,4,Female Divorced/Married,None,4,Car/Other,52,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,20,Existing Credits Paid,Furniture/Equipment,2212,Unknown/No Savings,4-7 Years,4,Male Single,None,4,Car/Other,39,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,Car (Used),12976,<100 DM,Unemployed,3,Female Divorced/Married,None,4,Unknown Property,38,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,22,Existing Credits Paid,Car (New),1283,Unknown/No Savings,4-7 Years,4,Female Divorced/Married,None,4,Life Insurance,25,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,12,Existing Credits Paid,Car (New),1330,<100 DM,<1 Year,4,Male Single,None,1,Real Estate,26,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,30,Delay in Paying,Business,4272,100-500 DM,1-4 Years,2,Male Single,None,2,Life Insurance,26,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,TV/Radio,2238,<100 DM,1-4 Years,2,Female Divorced/Married,None,1,Car/Other,25,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,TV/Radio,1126,Unknown/No Savings,<1 Year,4,Female Divorced/Married,None,2,Real Estate,21,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Critical Account,Furniture/Equipment,7374,<100 DM,Unemployed,4,Male Single,None,4,Life Insurance,40,Stores,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,15,Critical Account,Business,2326,500-1000 DM,1-4 Years,2,Male Single,None,4,Car/Other,27,Bank,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,9,Existing Credits Paid,Business,1449,<100 DM,4-7 Years,3,Female Divorced/Married,None,2,Car/Other,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Car (New),1820,<100 DM,1-4 Years,2,Male Married/Widowed,None,2,Life Insurance,30,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Furniture/Equipment,983,>1000 DM,<1 Year,1,Female Divorced/Married,None,4,Real Estate,19,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Car (New),3249,<100 DM,4-7 Years,2,Male Single,None,4,Unknown Property,39,Bank,Free,1,Highly Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,6,Critical Account,TV/Radio,1957,<100 DM,4-7 Years,1,Female Divorced/Married,None,4,Car/Other,31,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,9,Critical Account,Furniture/Equipment,2406,<100 DM,Unemployed,2,Male Single,None,3,Car/Other,31,None,Own House,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,39,Delay in Paying,Education,11760,100-500 DM,4-7 Years,2,Male Single,None,3,Unknown Property,32,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,2578,<100 DM,Unemployed,3,Female Divorced/Married,None,4,Unknown Property,55,None,Free,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Critical Account,Furniture/Equipment,2348,<100 DM,1-4 Years,3,Male Married/Widowed,None,2,Life Insurance,46,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),1223,<100 DM,>7 Years,1,Male Divorced/Separated,None,1,Real Estate,46,None,Rent,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,TV/Radio,1516,>1000 DM,1-4 Years,4,Female Divorced/Married,None,1,Real Estate,43,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,TV/Radio,1473,<100 DM,<1 Year,3,Male Married/Widowed,None,4,Real Estate,39,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Critical Account,Business,1887,Unknown/No Savings,1-4 Years,4,Male Married/Widowed,None,4,Real Estate,28,Bank,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Delay in Paying,Business,8648,<100 DM,<1 Year,2,Male Single,None,2,Car/Other,27,Bank,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,14,Delay in Paying,Car (New),802,<100 DM,1-4 Years,4,Male Single,None,2,Car/Other,27,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Delay in Paying,Car (New),2899,Unknown/No Savings,>7 Years,4,Male Single,None,4,Car/Other,43,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,TV/Radio,2039,<100 DM,<1 Year,1,Male Married/Widowed,None,1,Life Insurance,22,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Car (Used),2197,Unknown/No Savings,4-7 Years,4,Male Single,None,4,Car/Other,43,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,15,Existing Credits Paid,TV/Radio,1053,<100 DM,<1 Year,4,Male Married/Widowed,None,2,Real Estate,27,None,Own House,1,Skilled,1,No Telephone,No,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,3235,500-1000 DM,>7 Years,3,Male Divorced/Separated,None,2,Car/Other,26,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,12,Critical Account,Car (New),939,500-1000 DM,4-7 Years,4,Male Married/Widowed,None,2,Real Estate,28,None,Own House,3,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,24,Existing Credits Paid,TV/Radio,1967,<100 DM,>7 Years,4,Female Divorced/Married,None,4,Car/Other,20,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,33,Critical Account,Car (Used),7253,<100 DM,4-7 Years,3,Male Single,None,2,Car/Other,35,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Business,2292,<100 DM,Unemployed,4,Male Single,None,2,Car/Other,42,Stores,Own House,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,10,Existing Credits Paid,Car (New),1597,500-1000 DM,1-4 Years,3,Male Single,None,2,Unknown Property,40,None,Rent,1,Unskilled,2,No Telephone,No,Good Credit
+< 0 DM,24,Existing Credits Paid,Car (New),1381,Unknown/No Savings,1-4 Years,4,Female Divorced/Married,None,2,Life Insurance,35,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,36,Critical Account,Car (Used),5842,<100 DM,>7 Years,2,Male Single,None,2,Life Insurance,35,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Car (New),2579,<100 DM,<1 Year,4,Male Single,None,1,Real Estate,33,None,Own House,1,Unskilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,18,Delay in Paying,Education,8471,Unknown/No Savings,1-4 Years,1,Female Divorced/Married,None,2,Car/Other,23,None,Rent,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,21,Existing Credits Paid,Car (New),2782,500-1000 DM,4-7 Years,1,Female Divorced/Married,None,2,Car/Other,31,Bank,Own House,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,Car (New),1042,Unknown/No Savings,1-4 Years,4,Female Divorced/Married,None,2,Life Insurance,33,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,15,Existing Credits Paid,Car (New),3186,>1000 DM,4-7 Years,2,Female Divorced/Married,None,3,Car/Other,20,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Car (Used),2028,Unknown/No Savings,1-4 Years,4,Male Single,None,2,Car/Other,30,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Critical Account,Car (New),958,<100 DM,4-7 Years,2,Male Single,None,3,Real Estate,47,None,Own House,2,Unskilled,2,No Telephone,Yes,Good Credit
+No Checking Account,21,Delay in Paying,Furniture/Equipment,1591,100-500 DM,4-7 Years,4,Male Single,None,3,Real Estate,34,None,Own House,2,Highly Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Furniture/Equipment,2762,Unknown/No Savings,>7 Years,1,Female Divorced/Married,None,2,Life Insurance,25,Bank,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,18,Existing Credits Paid,Car (Used),2779,<100 DM,1-4 Years,1,Male Married/Widowed,None,3,Car/Other,21,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,28,Critical Account,TV/Radio,2743,<100 DM,>7 Years,4,Male Single,None,2,Car/Other,29,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,TV/Radio,1149,>1000 DM,1-4 Years,4,Male Single,None,3,Real Estate,46,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,9,Existing Credits Paid,Furniture/Equipment,1313,<100 DM,>7 Years,1,Male Single,None,4,Car/Other,20,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Critical Account,Repairs,1190,<100 DM,Unemployed,2,Female Divorced/Married,None,4,Unknown Property,55,None,Free,3,Unemployed,2,No Telephone,Yes,Bad Credit
+No Checking Account,5,Existing Credits Paid,Business,3448,<100 DM,4-7 Years,1,Male Single,None,4,Real Estate,74,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,Others,11328,<100 DM,1-4 Years,2,Male Single,Co-applicant,3,Car/Other,29,Bank,Own House,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,6,Critical Account,Furniture/Equipment,1872,<100 DM,Unemployed,4,Male Single,None,4,Unknown Property,36,None,Free,3,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,Repairs,2058,<100 DM,1-4 Years,4,Male Divorced/Separated,None,2,Real Estate,33,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,9,Existing Credits Paid,Furniture/Equipment,2136,<100 DM,1-4 Years,3,Male Single,None,2,Real Estate,25,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,1484,Unknown/No Savings,1-4 Years,2,Male Married/Widowed,None,1,Real Estate,25,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,6,Existing Credits Paid,Repairs,660,500-1000 DM,4-7 Years,2,Male Married/Widowed,None,4,Real Estate,23,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,Car (New),1287,>1000 DM,>7 Years,4,Female Divorced/Married,None,4,Real Estate,37,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,42,Critical Account,Repairs,3394,<100 DM,Unemployed,4,Male Single,Co-applicant,4,Car/Other,65,None,Own House,2,Unemployed,1,No Telephone,Yes,Good Credit
+>= 200 DM,12,All Credits Paid,Business,609,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Real Estate,26,None,Own House,1,Unemployed,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Car (New),1884,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,39,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,1620,<100 DM,1-4 Years,2,Female Divorced/Married,Co-applicant,3,Life Insurance,30,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,20,Delay in Paying,Others,2629,<100 DM,1-4 Years,2,Male Single,None,3,Car/Other,29,Bank,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Education,719,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,41,Bank,Own House,1,Unskilled,2,No Telephone,Yes,Bad Credit
+0 to 200 DM,48,Critical Account,Furniture/Equipment,5096,<100 DM,1-4 Years,2,Female Divorced/Married,None,3,Car/Other,30,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,9,Critical Account,Education,1244,Unknown/No Savings,>7 Years,4,Female Divorced/Married,None,4,Life Insurance,41,None,Rent,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Car (New),1842,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Car/Other,34,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,7,Existing Credits Paid,TV/Radio,2576,<100 DM,1-4 Years,2,Male Single,Guarantor,2,Real Estate,35,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,12,Existing Credits Paid,Furniture/Equipment,1424,Unknown/No Savings,>7 Years,3,Female Divorced/Married,None,4,Real Estate,55,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,15,Delay in Paying,Repairs,1512,>1000 DM,1-4 Years,3,Male Married/Widowed,None,3,Life Insurance,61,Stores,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,36,Critical Account,Car (Used),11054,Unknown/No Savings,1-4 Years,4,Male Single,None,2,Car/Other,30,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,6,Existing Credits Paid,TV/Radio,518,<100 DM,1-4 Years,3,Female Divorced/Married,None,1,Real Estate,29,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,No Credits/All Paid,Furniture/Equipment,2759,<100 DM,>7 Years,2,Male Single,None,4,Life Insurance,34,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (Used),2670,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,35,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Car (New),4817,<100 DM,4-7 Years,2,Male Single,Co-applicant,3,Life Insurance,31,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,Car (Used),2679,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Unknown Property,29,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,11,Critical Account,Car (New),3905,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,36,None,Rent,2,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Car (Used),3386,<100 DM,>7 Years,3,Male Single,None,4,Unknown Property,35,None,Free,1,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,6,Existing Credits Paid,Domestic Appliances,343,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Real Estate,27,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,TV/Radio,4594,<100 DM,<1 Year,3,Male Single,None,2,Car/Other,32,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Furniture/Equipment,3620,<100 DM,1-4 Years,1,Male Single,Guarantor,2,Life Insurance,37,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,15,Existing Credits Paid,Car (New),1721,<100 DM,<1 Year,2,Male Single,None,3,Real Estate,36,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Furniture/Equipment,3017,<100 DM,<1 Year,3,Female Divorced/Married,None,1,Real Estate,34,None,Rent,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Retraining,754,Unknown/No Savings,>7 Years,4,Male Single,None,4,Life Insurance,38,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Business,1950,<100 DM,4-7 Years,4,Male Single,None,1,Car/Other,34,Stores,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Car (Used),2924,<100 DM,1-4 Years,3,Male Single,Guarantor,4,Unknown Property,63,Bank,Own House,1,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,24,Delay in Paying,TV/Radio,1659,<100 DM,<1 Year,4,Female Divorced/Married,None,2,Car/Other,29,None,Rent,1,Unskilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,48,Delay in Paying,TV/Radio,7238,Unknown/No Savings,>7 Years,3,Male Single,None,3,Car/Other,32,Bank,Own House,2,Skilled,2,No Telephone,Yes,Good Credit
+No Checking Account,33,Delay in Paying,Business,2764,<100 DM,1-4 Years,2,Female Divorced/Married,None,2,Car/Other,26,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Delay in Paying,Car (Used),4679,<100 DM,4-7 Years,3,Male Single,None,3,Car/Other,35,None,Own House,2,Unskilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,TV/Radio,3092,100-500 DM,<1 Year,3,Male Married/Widowed,None,2,Car/Other,22,None,Rent,1,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,6,Existing Credits Paid,Education,448,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Life Insurance,23,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,9,Existing Credits Paid,Car (New),654,<100 DM,1-4 Years,4,Male Single,None,3,Car/Other,28,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,6,Existing Credits Paid,Retraining,1238,Unknown/No Savings,Unemployed,4,Male Single,None,4,Life Insurance,36,None,Own House,1,Highly Skilled,2,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Critical Account,TV/Radio,1245,<100 DM,1-4 Years,4,Male Married/Widowed,None,2,Car/Other,33,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,18,No Credits/All Paid,Furniture/Equipment,3114,<100 DM,<1 Year,1,Female Divorced/Married,None,4,Life Insurance,26,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,39,Existing Credits Paid,Car (Used),2569,500-1000 DM,1-4 Years,4,Male Single,None,4,Car/Other,24,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,24,Existing Credits Paid,TV/Radio,5152,<100 DM,4-7 Years,4,Male Single,None,2,Car/Other,25,Bank,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Business,1037,100-500 DM,4-7 Years,3,Male Single,None,4,Real Estate,39,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,15,Critical Account,Furniture/Equipment,1478,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,44,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Critical Account,TV/Radio,3573,<100 DM,1-4 Years,1,Female Divorced/Married,None,1,Real Estate,23,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,Car (New),1201,<100 DM,<1 Year,4,Male Single,None,1,Life Insurance,26,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,30,Existing Credits Paid,Furniture/Equipment,3622,>1000 DM,>7 Years,4,Female Divorced/Married,None,4,Life Insurance,57,None,Rent,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,15,Delay in Paying,Furniture/Equipment,960,>1000 DM,4-7 Years,3,Female Divorced/Married,None,2,Life Insurance,30,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Car (New),1163,500-1000 DM,1-4 Years,4,Male Single,None,4,Real Estate,44,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,6,Delay in Paying,Car (New),1209,<100 DM,Unemployed,4,Male Single,None,4,Life Insurance,47,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,3077,<100 DM,1-4 Years,2,Male Single,None,4,Car/Other,52,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (New),3757,<100 DM,>7 Years,4,Female Divorced/Married,Co-applicant,4,Unknown Property,62,None,Free,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,10,Existing Credits Paid,Car (New),1418,100-500 DM,1-4 Years,3,Male Single,None,2,Real Estate,35,None,Rent,1,Unskilled,1,No Telephone,No,Good Credit
+No Checking Account,6,Existing Credits Paid,Car (New),3518,<100 DM,1-4 Years,2,Male Single,Guarantor,3,Life Insurance,26,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,TV/Radio,1934,<100 DM,>7 Years,2,Male Single,None,2,Unknown Property,26,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,27,No Credits/All Paid,Business,8318,<100 DM,>7 Years,2,Female Divorced/Married,None,4,Unknown Property,42,None,Free,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,6,Critical Account,TV/Radio,1237,100-500 DM,1-4 Years,1,Female Divorced/Married,None,1,Life Insurance,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,6,Existing Credits Paid,TV/Radio,368,Unknown/No Savings,>7 Years,4,Male Single,None,4,Life Insurance,38,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Critical Account,Car (New),2122,<100 DM,1-4 Years,3,Male Single,None,2,Real Estate,39,None,Rent,2,Unskilled,2,No Telephone,No,Good Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,2996,Unknown/No Savings,1-4 Years,2,Male Married/Widowed,None,4,Car/Other,20,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,36,Existing Credits Paid,Furniture/Equipment,9034,100-500 DM,<1 Year,4,Male Single,Co-applicant,1,Unknown Property,29,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Furniture/Equipment,1585,<100 DM,4-7 Years,4,Male Single,None,3,Life Insurance,40,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,TV/Radio,1301,<100 DM,>7 Years,4,Male Married/Widowed,Guarantor,2,Real Estate,32,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,6,Critical Account,Car (New),1323,100-500 DM,>7 Years,2,Male Divorced/Separated,None,4,Car/Other,28,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Car (New),3123,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Life Insurance,27,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,36,Existing Credits Paid,Car (Used),5493,<100 DM,>7 Years,2,Male Single,None,4,Unknown Property,42,None,Free,1,Skilled,2,No Telephone,Yes,Good Credit
+>= 200 DM,9,Existing Credits Paid,TV/Radio,1126,100-500 DM,>7 Years,2,Male Divorced/Separated,None,4,Real Estate,49,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Critical Account,TV/Radio,1216,100-500 DM,<1 Year,4,Male Single,None,4,Unknown Property,38,Bank,Own House,2,Skilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Car (New),1207,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Life Insurance,24,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,10,Existing Credits Paid,Car (New),1309,Unknown/No Savings,1-4 Years,4,Male Single,Guarantor,4,Life Insurance,27,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,15,Critical Account,Car (Used),2360,500-1000 DM,1-4 Years,2,Male Single,None,2,Car/Other,36,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,15,All Credits Paid,Car (New),6850,100-500 DM,Unemployed,1,Male Single,None,2,Life Insurance,34,None,Own House,1,Highly Skilled,2,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,1413,<100 DM,1-4 Years,4,Male Married/Widowed,None,2,Life Insurance,28,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,39,Existing Credits Paid,Car (Used),8588,100-500 DM,>7 Years,4,Male Single,None,2,Car/Other,45,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Car (New),759,<100 DM,4-7 Years,4,Male Single,None,2,Real Estate,26,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,36,Existing Credits Paid,Car (Used),4686,<100 DM,1-4 Years,2,Male Single,None,2,Unknown Property,32,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,15,Existing Credits Paid,Business,2687,<100 DM,4-7 Years,2,Male Single,None,4,Life Insurance,26,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Delay in Paying,TV/Radio,585,<100 DM,1-4 Years,4,Male Married/Widowed,Co-applicant,4,Real Estate,20,None,Rent,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (New),2255,Unknown/No Savings,<1 Year,4,Male Single,None,1,Life Insurance,54,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,6,Critical Account,Car (New),609,<100 DM,4-7 Years,4,Female Divorced/Married,None,3,Life Insurance,37,None,Own House,2,Skilled,1,No Telephone,No,Good Credit
+< 0 DM,6,Critical Account,Car (New),1361,<100 DM,<1 Year,2,Male Single,None,4,Real Estate,40,None,Own House,1,Unskilled,2,No Telephone,No,Good Credit
+No Checking Account,36,Critical Account,Furniture/Equipment,7127,<100 DM,<1 Year,2,Female Divorced/Married,None,4,Life Insurance,23,None,Rent,2,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,6,Existing Credits Paid,Car (New),1203,100-500 DM,>7 Years,3,Male Single,None,2,Life Insurance,43,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,6,Critical Account,TV/Radio,700,Unknown/No Savings,>7 Years,4,Male Single,None,4,Unknown Property,36,None,Free,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,Repairs,5507,<100 DM,>7 Years,3,Male Single,None,4,Unknown Property,44,None,Free,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,TV/Radio,3190,<100 DM,1-4 Years,2,Female Divorced/Married,None,2,Real Estate,24,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,48,No Credits/All Paid,Furniture/Equipment,7119,<100 DM,1-4 Years,3,Male Single,None,4,Unknown Property,53,None,Free,2,Skilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,Car (Used),3488,100-500 DM,4-7 Years,3,Female Divorced/Married,None,4,Car/Other,23,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,TV/Radio,1113,<100 DM,1-4 Years,4,Female Divorced/Married,Guarantor,4,Real Estate,26,None,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,26,Existing Credits Paid,Car (Used),7966,<100 DM,<1 Year,2,Male Single,None,3,Car/Other,30,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Critical Account,Education,1532,100-500 DM,1-4 Years,4,Female Divorced/Married,None,3,Car/Other,31,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,4,Critical Account,TV/Radio,1503,<100 DM,4-7 Years,2,Male Single,None,1,Real Estate,42,None,Own House,2,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,TV/Radio,2302,<100 DM,1-4 Years,4,Male Divorced/Separated,None,4,Car/Other,31,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,6,Existing Credits Paid,Car (New),662,<100 DM,<1 Year,3,Male Single,None,4,Real Estate,41,None,Own House,1,Unskilled,2,Has Telephone,Yes,Good Credit
+0 to 200 DM,36,Existing Credits Paid,Education,2273,<100 DM,4-7 Years,3,Male Single,None,1,Car/Other,32,None,Own House,2,Skilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,15,Existing Credits Paid,Car (New),2631,100-500 DM,1-4 Years,2,Female Divorced/Married,None,4,Car/Other,28,None,Rent,2,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,12,Delay in Paying,Car (Used),1503,<100 DM,1-4 Years,4,Male Married/Widowed,None,4,Real Estate,41,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,1311,100-500 DM,4-7 Years,4,Male Married/Widowed,None,3,Life Insurance,26,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,3105,Unknown/No Savings,<1 Year,4,Male Single,None,2,Car/Other,25,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,21,Critical Account,Education,2319,<100 DM,<1 Year,2,Male Divorced/Separated,None,1,Car/Other,33,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,6,Existing Credits Paid,Car (New),1374,Unknown/No Savings,Unemployed,4,Female Divorced/Married,None,3,Life Insurance,75,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Critical Account,Furniture/Equipment,3612,<100 DM,>7 Years,3,Female Divorced/Married,None,4,Life Insurance,37,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,48,Existing Credits Paid,Car (New),7763,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,42,Bank,Free,1,Highly Skilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,18,Existing Credits Paid,Furniture/Equipment,3049,<100 DM,<1 Year,1,Female Divorced/Married,None,1,Life Insurance,45,Stores,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,1534,<100 DM,<1 Year,1,Male Married/Widowed,None,1,Real Estate,23,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Delay in Paying,Car (New),2032,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,60,None,Free,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,30,Existing Credits Paid,Furniture/Equipment,6350,Unknown/No Savings,>7 Years,4,Male Single,None,4,Life Insurance,31,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,18,Existing Credits Paid,Furniture/Equipment,2864,<100 DM,1-4 Years,2,Male Single,None,1,Real Estate,34,None,Own House,1,Unskilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,12,Critical Account,Car (New),1255,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,61,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Delay in Paying,Car (New),1333,<100 DM,Unemployed,4,Male Single,None,2,Real Estate,43,None,Free,2,Skilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Car (New),2022,<100 DM,1-4 Years,4,Female Divorced/Married,None,4,Car/Other,37,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,1552,<100 DM,4-7 Years,3,Male Single,None,1,Car/Other,32,Bank,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,12,All Credits Paid,TV/Radio,626,<100 DM,1-4 Years,4,Female Divorced/Married,None,4,Real Estate,24,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,48,Critical Account,Car (Used),8858,Unknown/No Savings,4-7 Years,2,Male Single,None,1,Unknown Property,35,None,Free,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Repairs,996,Unknown/No Savings,4-7 Years,4,Female Divorced/Married,None,4,Real Estate,23,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,6,All Credits Paid,TV/Radio,1750,500-1000 DM,>7 Years,2,Male Single,None,4,Life Insurance,45,Bank,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,48,Existing Credits Paid,TV/Radio,6999,<100 DM,4-7 Years,1,Male Married/Widowed,Guarantor,1,Real Estate,34,None,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,12,Critical Account,Car (New),1995,100-500 DM,<1 Year,4,Male Single,None,1,Car/Other,27,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,Existing Credits Paid,Education,1199,<100 DM,4-7 Years,4,Female Divorced/Married,None,4,Life Insurance,67,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,1331,<100 DM,<1 Year,2,Male Single,None,1,Car/Other,22,Stores,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,18,No Credits/All Paid,Car (New),2278,100-500 DM,<1 Year,3,Female Divorced/Married,None,3,Car/Other,28,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,21,No Credits/All Paid,Car (New),5003,Unknown/No Savings,1-4 Years,1,Female Divorced/Married,None,4,Life Insurance,29,Bank,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,24,All Credits Paid,Furniture/Equipment,3552,<100 DM,4-7 Years,3,Male Single,None,4,Car/Other,27,Bank,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,18,Critical Account,Furniture/Equipment,1928,<100 DM,<1 Year,2,Male Single,None,2,Real Estate,31,None,Own House,2,Unskilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Car (Used),2964,Unknown/No Savings,>7 Years,4,Male Single,None,4,Unknown Property,49,Bank,Free,1,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,24,All Credits Paid,TV/Radio,1546,<100 DM,4-7 Years,4,Male Single,Guarantor,4,Car/Other,24,Bank,Rent,1,Unskilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,6,Delay in Paying,TV/Radio,683,<100 DM,<1 Year,2,Female Divorced/Married,None,1,Life Insurance,29,Bank,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,36,Existing Credits Paid,Car (New),12389,Unknown/No Savings,1-4 Years,1,Male Single,None,4,Unknown Property,37,None,Free,1,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,24,Delay in Paying,Business,4712,Unknown/No Savings,1-4 Years,4,Male Single,None,2,Life Insurance,37,Bank,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,24,Delay in Paying,TV/Radio,1553,100-500 DM,4-7 Years,3,Female Divorced/Married,None,2,Life Insurance,23,None,Rent,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Car (New),1372,<100 DM,4-7 Years,2,Male Divorced/Separated,None,3,Car/Other,36,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,TV/Radio,2578,>1000 DM,>7 Years,2,Male Single,None,2,Car/Other,34,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,48,Existing Credits Paid,TV/Radio,3979,Unknown/No Savings,4-7 Years,4,Male Single,None,1,Car/Other,41,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,48,Existing Credits Paid,TV/Radio,6758,<100 DM,1-4 Years,3,Female Divorced/Married,None,2,Car/Other,31,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,3234,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Real Estate,23,None,Rent,1,Unskilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,30,Critical Account,TV/Radio,5954,<100 DM,4-7 Years,3,Male Single,Co-applicant,2,Car/Other,38,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (Used),5433,Unknown/No Savings,Unemployed,2,Female Divorced/Married,None,4,Life Insurance,26,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,15,Existing Credits Paid,Business,806,<100 DM,1-4 Years,4,Female Divorced/Married,None,4,Life Insurance,22,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,Existing Credits Paid,TV/Radio,1082,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,27,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Critical Account,Furniture/Equipment,2788,<100 DM,4-7 Years,2,Female Divorced/Married,Co-applicant,3,Car/Other,24,Bank,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,2930,<100 DM,4-7 Years,2,Female Divorced/Married,None,1,Real Estate,27,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,Education,1927,Unknown/No Savings,1-4 Years,3,Female Divorced/Married,None,2,Car/Other,33,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,36,Critical Account,Car (New),2820,<100 DM,<1 Year,4,Male Divorced/Separated,None,4,Car/Other,27,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,Retraining,937,<100 DM,<1 Year,4,Male Married/Widowed,None,3,Car/Other,27,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Critical Account,Car (New),1056,<100 DM,>7 Years,3,Male Single,Guarantor,3,Real Estate,30,Bank,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,12,Critical Account,Car (New),3124,<100 DM,<1 Year,1,Male Single,None,3,Real Estate,49,Bank,Own House,2,Unskilled,2,No Telephone,Yes,Good Credit
+No Checking Account,9,Existing Credits Paid,Furniture/Equipment,1388,<100 DM,1-4 Years,4,Female Divorced/Married,None,2,Real Estate,26,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,36,Existing Credits Paid,Repairs,2384,<100 DM,<1 Year,4,Male Single,None,1,Unknown Property,33,None,Rent,1,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Car (New),2133,Unknown/No Savings,>7 Years,4,Female Divorced/Married,None,4,Unknown Property,52,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Furniture/Equipment,2039,<100 DM,1-4 Years,1,Female Divorced/Married,None,4,Real Estate,20,Bank,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,9,Critical Account,Car (New),2799,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,36,None,Rent,2,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,1289,<100 DM,1-4 Years,4,Male Single,Guarantor,1,Life Insurance,21,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Domestic Appliances,1217,<100 DM,1-4 Years,4,Male Married/Widowed,None,3,Real Estate,47,None,Own House,1,Unskilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,12,Critical Account,Furniture/Equipment,2246,<100 DM,>7 Years,3,Male Single,None,3,Life Insurance,60,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,12,Critical Account,TV/Radio,385,<100 DM,4-7 Years,4,Female Divorced/Married,None,3,Real Estate,58,None,Own House,4,Unskilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,24,Delay in Paying,Car (New),1965,Unknown/No Savings,1-4 Years,4,Female Divorced/Married,None,4,Car/Other,42,None,Rent,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,21,Existing Credits Paid,Business,1572,>1000 DM,>7 Years,4,Female Divorced/Married,None,4,Real Estate,36,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,Car (New),2718,<100 DM,1-4 Years,3,Female Divorced/Married,None,4,Life Insurance,20,None,Rent,1,Unskilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,24,All Credits Paid,Others,1358,Unknown/No Savings,>7 Years,4,Male Single,None,3,Car/Other,40,Stores,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,6,All Credits Paid,Car (New),931,100-500 DM,<1 Year,1,Female Divorced/Married,None,1,Life Insurance,32,Stores,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Car (New),1442,<100 DM,4-7 Years,4,Female Divorced/Married,None,4,Car/Other,23,None,Rent,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,24,No Credits/All Paid,Business,4241,<100 DM,1-4 Years,1,Male Single,None,4,Real Estate,36,None,Own House,3,Unskilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,18,Critical Account,Car (New),2775,<100 DM,4-7 Years,2,Male Single,None,2,Life Insurance,31,Bank,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Delay in Paying,Business,3863,<100 DM,1-4 Years,1,Male Single,None,2,Unknown Property,32,None,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,7,Existing Credits Paid,TV/Radio,2329,<100 DM,<1 Year,1,Female Divorced/Married,Guarantor,1,Real Estate,45,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,Existing Credits Paid,Furniture/Equipment,918,<100 DM,1-4 Years,4,Female Divorced/Married,None,1,Life Insurance,30,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,24,All Credits Paid,Education,1837,<100 DM,4-7 Years,4,Female Divorced/Married,None,4,Unknown Property,34,Bank,Free,1,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,36,Existing Credits Paid,Furniture/Equipment,3349,<100 DM,1-4 Years,4,Female Divorced/Married,None,2,Car/Other,28,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+>= 200 DM,10,Existing Credits Paid,Furniture/Equipment,1275,<100 DM,<1 Year,4,Female Divorced/Married,None,2,Life Insurance,23,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,All Credits Paid,Furniture/Equipment,2828,500-1000 DM,1-4 Years,4,Male Single,None,4,Real Estate,22,Stores,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,Business,4526,<100 DM,1-4 Years,3,Male Single,None,2,Real Estate,74,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,36,Existing Credits Paid,TV/Radio,2671,100-500 DM,1-4 Years,4,Female Divorced/Married,Co-applicant,4,Unknown Property,50,None,Free,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,18,Existing Credits Paid,TV/Radio,2051,<100 DM,<1 Year,4,Male Single,None,1,Real Estate,33,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Existing Credits Paid,Car (Used),1300,Unknown/No Savings,>7 Years,4,Male Single,None,4,Unknown Property,45,Bank,Free,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Domestic Appliances,741,100-500 DM,Unemployed,4,Female Divorced/Married,None,3,Life Insurance,22,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,10,Existing Credits Paid,Car (New),1240,100-500 DM,>7 Years,1,Female Divorced/Married,None,4,Unknown Property,48,None,Free,1,Unskilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,21,Existing Credits Paid,TV/Radio,3357,>1000 DM,<1 Year,4,Female Divorced/Married,None,2,Car/Other,29,Bank,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,All Credits Paid,Car (Used),3632,<100 DM,1-4 Years,1,Female Divorced/Married,Guarantor,4,Car/Other,22,Bank,Rent,1,Skilled,1,No Telephone,No,Good Credit
+No Checking Account,18,Delay in Paying,Furniture/Equipment,1808,<100 DM,4-7 Years,4,Female Divorced/Married,None,1,Real Estate,22,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,48,No Credits/All Paid,Business,12204,Unknown/No Savings,1-4 Years,2,Male Single,None,2,Car/Other,48,Bank,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,60,Delay in Paying,TV/Radio,9157,Unknown/No Savings,1-4 Years,2,Male Single,None,2,Unknown Property,27,None,Free,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,6,Critical Account,Car (New),3676,<100 DM,1-4 Years,1,Male Single,None,3,Real Estate,37,None,Rent,3,Skilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,30,Existing Credits Paid,Furniture/Equipment,3441,100-500 DM,1-4 Years,2,Female Divorced/Married,Co-applicant,4,Car/Other,21,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Car (New),640,<100 DM,1-4 Years,4,Male Divorced/Separated,None,2,Real Estate,49,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,21,Critical Account,Business,3652,<100 DM,4-7 Years,2,Male Single,None,3,Life Insurance,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,Car (New),1530,<100 DM,1-4 Years,3,Male Single,None,2,Life Insurance,32,Bank,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,48,Existing Credits Paid,Business,3914,Unknown/No Savings,1-4 Years,4,Male Divorced/Separated,None,2,Real Estate,38,Bank,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,1858,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Car/Other,22,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,TV/Radio,2600,<100 DM,1-4 Years,4,Male Single,None,4,Unknown Property,65,None,Free,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,15,Existing Credits Paid,TV/Radio,1979,Unknown/No Savings,>7 Years,4,Male Single,None,2,Car/Other,35,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,6,Existing Credits Paid,Furniture/Equipment,2116,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,41,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,9,All Credits Paid,Car (New),1437,100-500 DM,4-7 Years,2,Male Single,None,3,Unknown Property,29,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,42,Critical Account,Furniture/Equipment,4042,500-1000 DM,1-4 Years,4,Male Single,None,4,Real Estate,36,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,9,Existing Credits Paid,Education,3832,Unknown/No Savings,>7 Years,1,Male Single,None,4,Real Estate,64,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,TV/Radio,3660,<100 DM,1-4 Years,2,Female Divorced/Married,None,4,Car/Other,28,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,All Credits Paid,Furniture/Equipment,1553,<100 DM,1-4 Years,4,Male Single,None,3,Car/Other,44,Bank,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,15,Existing Credits Paid,TV/Radio,1444,Unknown/No Savings,<1 Year,4,Male Single,None,1,Life Insurance,23,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,9,Existing Credits Paid,Furniture/Equipment,1980,<100 DM,<1 Year,2,Female Divorced/Married,Co-applicant,2,Car/Other,19,None,Rent,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,24,Existing Credits Paid,Car (New),1355,<100 DM,<1 Year,3,Female Divorced/Married,None,4,Car/Other,25,None,Own House,1,Unskilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Education,1393,<100 DM,>7 Years,4,Male Single,None,4,Life Insurance,47,Bank,Own House,3,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,1376,500-1000 DM,4-7 Years,4,Female Divorced/Married,None,1,Car/Other,28,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,60,Delay in Paying,TV/Radio,15653,<100 DM,4-7 Years,2,Male Single,None,4,Car/Other,21,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,1493,<100 DM,<1 Year,4,Female Divorced/Married,None,3,Car/Other,34,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,42,Delay in Paying,TV/Radio,4370,<100 DM,4-7 Years,3,Male Single,None,2,Life Insurance,26,Bank,Own House,2,Skilled,2,Has Telephone,Yes,Bad Credit
+< 0 DM,18,Existing Credits Paid,Education,750,<100 DM,Unemployed,4,Female Divorced/Married,None,1,Real Estate,27,None,Own House,1,Unemployed,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,15,Existing Credits Paid,Repairs,1308,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,38,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Existing Credits Paid,Education,4623,100-500 DM,1-4 Years,3,Male Single,None,2,Life Insurance,40,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,TV/Radio,1851,<100 DM,4-7 Years,4,Male Married/Widowed,Guarantor,2,Car/Other,33,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,18,Critical Account,TV/Radio,1880,<100 DM,4-7 Years,4,Male Married/Widowed,None,1,Life Insurance,32,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,36,Delay in Paying,Business,7980,Unknown/No Savings,<1 Year,4,Male Single,None,4,Car/Other,27,None,Rent,2,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,30,No Credits/All Paid,Furniture/Equipment,4583,<100 DM,1-4 Years,2,Male Divorced/Separated,Guarantor,2,Real Estate,32,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Car (New),1386,500-1000 DM,1-4 Years,2,Female Divorced/Married,None,2,Life Insurance,26,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,24,Existing Credits Paid,Car (New),947,<100 DM,4-7 Years,4,Male Single,None,3,Unknown Property,38,Bank,Free,1,Skilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,Education,684,<100 DM,1-4 Years,4,Male Single,None,4,Car/Other,40,None,Rent,1,Unskilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,48,Existing Credits Paid,Education,7476,<100 DM,4-7 Years,4,Male Single,None,1,Unknown Property,50,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Furniture/Equipment,1922,<100 DM,1-4 Years,4,Male Single,None,2,Life Insurance,37,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Car (New),2303,<100 DM,>7 Years,4,Male Single,Co-applicant,1,Real Estate,45,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,36,Delay in Paying,Car (New),8086,100-500 DM,>7 Years,2,Male Single,None,4,Car/Other,42,None,Own House,4,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Car (Used),2346,<100 DM,4-7 Years,4,Male Single,None,3,Car/Other,35,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,14,Existing Credits Paid,Car (New),3973,<100 DM,Unemployed,1,Male Single,None,4,Unknown Property,22,None,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),888,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,41,Bank,Own House,1,Unskilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,48,Existing Credits Paid,TV/Radio,10222,Unknown/No Savings,4-7 Years,4,Male Single,None,3,Car/Other,37,Stores,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,30,No Credits/All Paid,Business,4221,<100 DM,1-4 Years,2,Female Divorced/Married,None,1,Car/Other,28,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Critical Account,Furniture/Equipment,6361,<100 DM,>7 Years,2,Male Single,None,1,Unknown Property,41,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,12,Existing Credits Paid,TV/Radio,1297,<100 DM,1-4 Years,3,Male Married/Widowed,None,4,Real Estate,23,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Car (New),900,Unknown/No Savings,1-4 Years,4,Male Married/Widowed,None,2,Car/Other,23,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,21,Existing Credits Paid,Furniture/Equipment,2241,<100 DM,>7 Years,4,Male Single,None,2,Real Estate,50,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,6,Delay in Paying,Furniture/Equipment,1050,<100 DM,Unemployed,4,Male Single,None,1,Life Insurance,35,Stores,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,6,Critical Account,Education,1047,<100 DM,1-4 Years,2,Female Divorced/Married,None,4,Life Insurance,50,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,Others,6314,<100 DM,Unemployed,4,Male Single,Co-applicant,2,Unknown Property,27,Bank,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,30,All Credits Paid,Furniture/Equipment,3496,>1000 DM,1-4 Years,4,Male Single,None,2,Car/Other,34,Stores,Own House,1,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,48,All Credits Paid,Business,3609,<100 DM,1-4 Years,1,Female Divorced/Married,None,1,Real Estate,27,Stores,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Critical Account,Car (New),4843,<100 DM,>7 Years,3,Male Single,Co-applicant,4,Life Insurance,43,None,Rent,2,Skilled,1,Has Telephone,Yes,Bad Credit
+>= 200 DM,30,Critical Account,TV/Radio,3017,<100 DM,>7 Years,4,Male Single,None,4,Life Insurance,47,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,Business,4139,100-500 DM,1-4 Years,3,Male Single,None,3,Life Insurance,27,None,Own House,2,Unskilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,36,Existing Credits Paid,Business,5742,100-500 DM,4-7 Years,2,Male Single,None,2,Car/Other,31,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,60,Existing Credits Paid,Car (New),10366,<100 DM,>7 Years,2,Male Single,None,4,Life Insurance,42,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,6,Critical Account,Car (New),2080,500-1000 DM,1-4 Years,1,Male Married/Widowed,None,2,Car/Other,24,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,21,Delay in Paying,Business,2580,500-1000 DM,<1 Year,4,Male Single,None,2,Real Estate,41,Bank,Own House,1,Unskilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,30,Critical Account,TV/Radio,4530,<100 DM,4-7 Years,4,Female Divorced/Married,None,4,Car/Other,26,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,Furniture/Equipment,5150,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,33,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,72,Existing Credits Paid,TV/Radio,5595,100-500 DM,1-4 Years,2,Male Married/Widowed,None,2,Car/Other,24,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,TV/Radio,2384,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,64,Bank,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,TV/Radio,1453,<100 DM,<1 Year,3,Female Divorced/Married,None,1,Real Estate,26,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,6,Existing Credits Paid,Education,1538,<100 DM,<1 Year,1,Female Divorced/Married,None,2,Unknown Property,56,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,2279,Unknown/No Savings,1-4 Years,4,Male Single,None,4,Unknown Property,37,None,Free,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,15,Delay in Paying,TV/Radio,1478,<100 DM,1-4 Years,4,Male Married/Widowed,None,3,Real Estate,33,Bank,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,TV/Radio,5103,<100 DM,<1 Year,3,Male Married/Widowed,None,3,Unknown Property,47,None,Free,3,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,36,Delay in Paying,Business,9857,100-500 DM,4-7 Years,1,Male Single,None,3,Life Insurance,31,None,Own House,2,Unskilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,60,Existing Credits Paid,Car (New),6527,Unknown/No Savings,1-4 Years,4,Male Single,None,4,Unknown Property,34,None,Free,1,Skilled,2,Has Telephone,Yes,Good Credit
+>= 200 DM,10,Critical Account,TV/Radio,1347,Unknown/No Savings,4-7 Years,4,Male Single,None,2,Life Insurance,27,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,36,Delay in Paying,Car (New),2862,100-500 DM,>7 Years,4,Male Single,None,3,Unknown Property,30,None,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,9,Existing Credits Paid,TV/Radio,2753,100-500 DM,>7 Years,3,Male Single,Co-applicant,4,Car/Other,35,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Car (New),3651,>1000 DM,1-4 Years,1,Male Single,None,3,Life Insurance,31,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,15,Critical Account,Furniture/Equipment,975,<100 DM,1-4 Years,2,Male Divorced/Separated,None,3,Life Insurance,25,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,15,Existing Credits Paid,Repairs,2631,100-500 DM,1-4 Years,3,Female Divorced/Married,None,2,Real Estate,25,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,TV/Radio,2896,100-500 DM,<1 Year,2,Male Single,None,1,Car/Other,29,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,6,Critical Account,Car (New),4716,Unknown/No Savings,<1 Year,1,Male Single,None,3,Real Estate,44,None,Own House,2,Unskilled,2,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,2284,<100 DM,4-7 Years,4,Male Single,None,2,Car/Other,28,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,6,Existing Credits Paid,Car (Used),1236,500-1000 DM,1-4 Years,2,Male Single,None,4,Life Insurance,50,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,1103,<100 DM,4-7 Years,4,Male Single,Guarantor,3,Real Estate,29,None,Own House,2,Skilled,1,No Telephone,No,Good Credit
+No Checking Account,12,Critical Account,Car (New),926,<100 DM,Unemployed,1,Female Divorced/Married,None,2,Life Insurance,38,None,Own House,1,Unemployed,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,TV/Radio,1800,<100 DM,1-4 Years,4,Male Single,None,2,Car/Other,24,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,15,Existing Credits Paid,Education,1905,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,40,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Furniture/Equipment,1123,500-1000 DM,1-4 Years,4,Female Divorced/Married,None,4,Car/Other,29,None,Rent,1,Unskilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,48,Critical Account,Car (Used),6331,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,46,None,Free,2,Skilled,1,Has Telephone,Yes,Bad Credit
+>= 200 DM,24,Existing Credits Paid,TV/Radio,1377,100-500 DM,>7 Years,4,Female Divorced/Married,None,2,Unknown Property,47,None,Free,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,30,Delay in Paying,Business,2503,100-500 DM,>7 Years,4,Male Single,None,2,Life Insurance,41,Stores,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,27,Existing Credits Paid,Business,2528,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Life Insurance,32,None,Own House,1,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,15,Existing Credits Paid,Car (New),5324,500-1000 DM,>7 Years,1,Female Divorced/Married,None,4,Unknown Property,35,None,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,48,Existing Credits Paid,Car (New),6560,100-500 DM,4-7 Years,3,Male Single,None,2,Life Insurance,24,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,12,No Credits/All Paid,Furniture/Equipment,2969,<100 DM,<1 Year,4,Female Divorced/Married,None,3,Life Insurance,25,None,Rent,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,9,Existing Credits Paid,TV/Radio,1206,<100 DM,>7 Years,4,Female Divorced/Married,None,4,Real Estate,25,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,Existing Credits Paid,TV/Radio,2118,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,37,None,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,TV/Radio,629,500-1000 DM,>7 Years,4,Male Single,None,3,Life Insurance,32,Bank,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,6,All Credits Paid,Education,1198,<100 DM,>7 Years,4,Female Divorced/Married,None,4,Unknown Property,35,None,Free,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,21,Existing Credits Paid,Car (Used),2476,Unknown/No Savings,>7 Years,4,Male Single,None,4,Real Estate,46,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,9,Critical Account,TV/Radio,1138,<100 DM,1-4 Years,4,Male Single,None,4,Real Estate,25,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,60,Existing Credits Paid,Car (New),14027,<100 DM,4-7 Years,4,Male Single,None,2,Unknown Property,27,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,30,Critical Account,Car (Used),7596,Unknown/No Savings,>7 Years,1,Male Single,None,4,Car/Other,63,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,30,Critical Account,TV/Radio,3077,Unknown/No Savings,>7 Years,3,Male Single,None,2,Car/Other,40,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,TV/Radio,1505,<100 DM,1-4 Years,4,Male Single,None,2,Unknown Property,32,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,24,Critical Account,TV/Radio,3148,Unknown/No Savings,1-4 Years,3,Male Single,None,2,Car/Other,31,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,20,No Credits/All Paid,Car (Used),6148,100-500 DM,>7 Years,3,Male Married/Widowed,None,4,Car/Other,31,Bank,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,9,No Credits/All Paid,TV/Radio,1337,<100 DM,<1 Year,4,Male Single,None,2,Car/Other,34,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,6,All Credits Paid,Education,433,>1000 DM,<1 Year,4,Female Divorced/Married,None,2,Life Insurance,24,Bank,Rent,1,Skilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,Car (New),1228,<100 DM,1-4 Years,4,Female Divorced/Married,None,2,Real Estate,24,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,9,Existing Credits Paid,TV/Radio,790,500-1000 DM,1-4 Years,4,Female Divorced/Married,None,3,Real Estate,66,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,27,Existing Credits Paid,Car (New),2570,<100 DM,1-4 Years,3,Female Divorced/Married,None,3,Real Estate,21,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,6,Critical Account,Car (New),250,>1000 DM,1-4 Years,2,Female Divorced/Married,None,2,Real Estate,41,Bank,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Critical Account,TV/Radio,1316,500-1000 DM,1-4 Years,2,Male Married/Widowed,None,2,Life Insurance,47,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,TV/Radio,1882,<100 DM,1-4 Years,4,Female Divorced/Married,None,4,Car/Other,25,Bank,Rent,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,48,All Credits Paid,Business,6416,<100 DM,>7 Years,4,Female Divorced/Married,None,3,Unknown Property,59,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,24,Critical Account,Business,1275,>1000 DM,1-4 Years,2,Male Divorced/Separated,None,4,Real Estate,36,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,24,Delay in Paying,TV/Radio,6403,<100 DM,<1 Year,1,Male Single,None,2,Car/Other,33,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,TV/Radio,1987,<100 DM,1-4 Years,2,Male Single,None,4,Real Estate,21,None,Rent,1,Unskilled,2,No Telephone,Yes,Bad Credit
+0 to 200 DM,8,Existing Credits Paid,TV/Radio,760,<100 DM,4-7 Years,4,Female Divorced/Married,Guarantor,2,Real Estate,44,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (Used),2603,>1000 DM,1-4 Years,2,Female Divorced/Married,None,4,Car/Other,28,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,4,Critical Account,Car (New),3380,<100 DM,4-7 Years,1,Female Divorced/Married,None,1,Real Estate,37,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,36,All Credits Paid,Domestic Appliances,3990,Unknown/No Savings,<1 Year,3,Female Divorced/Married,None,2,Unknown Property,29,Bank,Own House,1,Unemployed,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,Car (Used),11560,<100 DM,1-4 Years,1,Female Divorced/Married,None,4,Car/Other,23,None,Rent,2,Highly Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,18,Existing Credits Paid,Car (New),4380,100-500 DM,1-4 Years,3,Male Single,None,4,Car/Other,35,None,Own House,1,Unskilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,6,Critical Account,Car (New),6761,<100 DM,4-7 Years,1,Male Single,None,3,Unknown Property,45,None,Own House,2,Highly Skilled,2,Has Telephone,Yes,Good Credit
+0 to 200 DM,30,No Credits/All Paid,Business,4280,100-500 DM,1-4 Years,4,Female Divorced/Married,None,4,Car/Other,26,None,Rent,2,Unskilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,All Credits Paid,Car (New),2325,100-500 DM,4-7 Years,2,Male Single,None,3,Car/Other,32,Bank,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,10,All Credits Paid,TV/Radio,1048,<100 DM,1-4 Years,4,Male Single,None,4,Real Estate,23,Stores,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,21,Existing Credits Paid,TV/Radio,3160,Unknown/No Savings,>7 Years,4,Male Single,None,3,Life Insurance,41,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,All Credits Paid,Furniture/Equipment,2483,500-1000 DM,1-4 Years,4,Male Single,None,4,Real Estate,22,Stores,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,39,Critical Account,Furniture/Equipment,14179,Unknown/No Savings,4-7 Years,4,Male Single,None,4,Life Insurance,30,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,13,Critical Account,Business,1797,<100 DM,<1 Year,3,Male Single,None,1,Life Insurance,28,Bank,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,15,Existing Credits Paid,Car (New),2511,<100 DM,Unemployed,1,Female Divorced/Married,None,4,Car/Other,23,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Car (New),1274,<100 DM,<1 Year,3,Female Divorced/Married,None,1,Real Estate,37,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,21,Existing Credits Paid,Car (Used),5248,Unknown/No Savings,1-4 Years,1,Male Single,None,3,Car/Other,26,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Existing Credits Paid,Car (Used),3029,<100 DM,4-7 Years,2,Male Single,None,2,Car/Other,33,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,6,Existing Credits Paid,Furniture/Equipment,428,<100 DM,>7 Years,2,Female Divorced/Married,None,1,Life Insurance,49,Bank,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Car (New),976,<100 DM,<1 Year,1,Female Divorced/Married,None,2,Car/Other,23,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,12,Existing Credits Paid,Business,841,100-500 DM,4-7 Years,2,Female Divorced/Married,None,4,Real Estate,23,None,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,30,Critical Account,TV/Radio,5771,<100 DM,4-7 Years,4,Female Divorced/Married,None,2,Car/Other,25,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Delay in Paying,Repairs,1555,>1000 DM,>7 Years,4,Male Single,None,4,Unknown Property,55,None,Free,2,Skilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Car (New),1285,Unknown/No Savings,4-7 Years,4,Female Divorced/Married,None,4,Unknown Property,32,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,6,Critical Account,Car (New),1299,<100 DM,1-4 Years,1,Male Single,None,1,Real Estate,74,None,Own House,3,Unemployed,2,No Telephone,No,Good Credit
+>= 200 DM,15,Critical Account,TV/Radio,1271,Unknown/No Savings,1-4 Years,3,Male Single,None,4,Unknown Property,39,None,Free,2,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,Car (New),1393,<100 DM,1-4 Years,2,Male Single,Guarantor,2,Real Estate,31,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Critical Account,Car (New),691,<100 DM,>7 Years,4,Male Single,None,3,Life Insurance,35,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,15,Critical Account,Car (New),5045,Unknown/No Savings,>7 Years,1,Female Divorced/Married,None,4,Car/Other,59,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,18,Critical Account,Furniture/Equipment,2124,<100 DM,1-4 Years,4,Female Divorced/Married,None,4,Real Estate,24,None,Rent,2,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,TV/Radio,2214,<100 DM,1-4 Years,4,Male Single,None,3,Life Insurance,24,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,21,Critical Account,Car (New),12680,Unknown/No Savings,>7 Years,4,Male Single,None,4,Unknown Property,30,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Car (New),2463,100-500 DM,4-7 Years,4,Male Married/Widowed,None,3,Life Insurance,27,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,TV/Radio,1155,<100 DM,>7 Years,3,Male Married/Widowed,Guarantor,3,Real Estate,40,Bank,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,30,Existing Credits Paid,Furniture/Equipment,3108,<100 DM,<1 Year,2,Male Divorced/Separated,None,4,Life Insurance,31,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,10,Existing Credits Paid,Car (Used),2901,Unknown/No Savings,<1 Year,1,Female Divorced/Married,None,4,Real Estate,31,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Critical Account,Furniture/Equipment,3617,<100 DM,>7 Years,1,Male Single,None,4,Car/Other,28,None,Rent,3,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,TV/Radio,1655,<100 DM,>7 Years,2,Male Single,None,4,Real Estate,63,None,Own House,2,Unskilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Car (Used),2812,Unknown/No Savings,>7 Years,2,Female Divorced/Married,None,4,Real Estate,26,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Critical Account,Education,8065,<100 DM,1-4 Years,3,Female Divorced/Married,None,2,Unknown Property,25,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,21,Critical Account,Car (Used),3275,<100 DM,>7 Years,1,Male Single,None,4,Car/Other,36,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,TV/Radio,2223,100-500 DM,>7 Years,4,Male Single,None,4,Life Insurance,52,Bank,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,12,Critical Account,Car (New),1480,500-1000 DM,Unemployed,2,Male Single,None,4,Unknown Property,66,Bank,Free,3,Unemployed,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Car (New),1371,Unknown/No Savings,1-4 Years,4,Female Divorced/Married,None,4,Real Estate,25,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,36,Critical Account,Car (New),3535,<100 DM,4-7 Years,4,Male Single,None,4,Car/Other,37,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,TV/Radio,3509,<100 DM,4-7 Years,4,Female Divorced/Married,Guarantor,1,Real Estate,25,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Critical Account,Car (Used),5711,>1000 DM,>7 Years,4,Male Single,None,2,Car/Other,38,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,Repairs,3872,<100 DM,Unemployed,2,Female Divorced/Married,None,4,Car/Other,67,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,39,Critical Account,TV/Radio,4933,<100 DM,4-7 Years,2,Male Single,Guarantor,2,Real Estate,25,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Car (New),1940,>1000 DM,>7 Years,4,Male Single,None,4,Real Estate,60,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,No Credits/All Paid,Retraining,1410,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,31,None,Own House,1,Unskilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),836,100-500 DM,<1 Year,4,Female Divorced/Married,None,2,Life Insurance,23,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,20,Existing Credits Paid,Car (Used),6468,Unknown/No Savings,Unemployed,1,Male Divorced/Separated,None,4,Real Estate,60,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,18,Existing Credits Paid,Business,1941,>1000 DM,1-4 Years,4,Male Single,None,2,Life Insurance,35,None,Own House,1,Unskilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,22,Existing Credits Paid,TV/Radio,2675,500-1000 DM,>7 Years,3,Male Single,None,4,Car/Other,40,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,48,Critical Account,Car (Used),2751,Unknown/No Savings,>7 Years,4,Male Single,None,3,Car/Other,38,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+0 to 200 DM,48,Delay in Paying,Education,6224,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,50,None,Free,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,40,Critical Account,Education,5998,<100 DM,1-4 Years,4,Male Single,None,3,Unknown Property,27,Bank,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,21,Existing Credits Paid,Business,1188,<100 DM,>7 Years,2,Female Divorced/Married,None,4,Life Insurance,39,None,Own House,1,Skilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,Car (Used),6313,Unknown/No Savings,>7 Years,3,Male Single,None,4,Car/Other,41,None,Own House,1,Highly Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,6,Critical Account,Furniture/Equipment,1221,Unknown/No Savings,1-4 Years,1,Male Married/Widowed,None,2,Life Insurance,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,24,Existing Credits Paid,Furniture/Equipment,2892,<100 DM,>7 Years,3,Male Divorced/Separated,None,4,Unknown Property,51,None,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Furniture/Equipment,3062,500-1000 DM,>7 Years,4,Male Single,None,3,Unknown Property,32,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,9,Existing Credits Paid,Furniture/Equipment,2301,100-500 DM,<1 Year,2,Female Divorced/Married,None,4,Life Insurance,22,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Car (Used),7511,Unknown/No Savings,>7 Years,1,Male Single,None,4,Life Insurance,51,None,Free,1,Skilled,2,Has Telephone,Yes,Bad Credit
+No Checking Account,12,Critical Account,Furniture/Equipment,1258,<100 DM,<1 Year,2,Female Divorced/Married,None,4,Life Insurance,22,None,Rent,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Delay in Paying,Car (New),717,Unknown/No Savings,>7 Years,4,Male Married/Widowed,None,4,Car/Other,54,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,9,Existing Credits Paid,Car (New),1549,Unknown/No Savings,<1 Year,4,Male Single,None,2,Real Estate,35,None,Own House,1,Unemployed,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,Education,1597,<100 DM,>7 Years,4,Male Single,None,4,Unknown Property,54,None,Free,2,Skilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Critical Account,TV/Radio,1795,<100 DM,>7 Years,3,Female Divorced/Married,Guarantor,4,Real Estate,48,Bank,Rent,2,Unskilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,20,Critical Account,Furniture/Equipment,4272,<100 DM,>7 Years,1,Female Divorced/Married,None,4,Life Insurance,24,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,TV/Radio,976,Unknown/No Savings,>7 Years,4,Male Single,None,4,Car/Other,35,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),7472,Unknown/No Savings,Unemployed,1,Female Divorced/Married,None,2,Real Estate,24,None,Rent,1,Unemployed,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Car (New),9271,<100 DM,4-7 Years,2,Male Single,None,1,Car/Other,24,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,6,Existing Credits Paid,TV/Radio,590,<100 DM,<1 Year,3,Male Married/Widowed,None,3,Real Estate,26,None,Own House,1,Unskilled,1,No Telephone,No,Good Credit
+No Checking Account,12,Critical Account,TV/Radio,930,Unknown/No Savings,>7 Years,4,Male Single,None,4,Real Estate,65,None,Own House,4,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,42,All Credits Paid,Car (Used),9283,<100 DM,Unemployed,1,Male Single,None,2,Unknown Property,55,Bank,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,15,No Credits/All Paid,Car (New),1778,<100 DM,<1 Year,2,Female Divorced/Married,None,1,Real Estate,26,None,Rent,2,Unemployed,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,8,Existing Credits Paid,Business,907,<100 DM,<1 Year,3,Male Married/Widowed,None,2,Real Estate,26,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,6,Existing Credits Paid,TV/Radio,484,<100 DM,4-7 Years,3,Male Married/Widowed,Guarantor,3,Real Estate,28,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Critical Account,Car (Used),9629,<100 DM,4-7 Years,4,Male Single,None,4,Car/Other,24,None,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,48,Existing Credits Paid,Domestic Appliances,3051,<100 DM,1-4 Years,3,Male Single,None,4,Car/Other,54,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,48,Existing Credits Paid,Car (New),3931,<100 DM,4-7 Years,4,Male Single,None,4,Unknown Property,46,None,Free,1,Skilled,2,No Telephone,Yes,Bad Credit
+0 to 200 DM,36,Delay in Paying,Car (New),7432,<100 DM,1-4 Years,2,Female Divorced/Married,None,2,Life Insurance,54,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,6,Existing Credits Paid,Domestic Appliances,1338,500-1000 DM,1-4 Years,1,Male Divorced/Separated,None,4,Real Estate,62,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,6,Critical Account,TV/Radio,1554,<100 DM,4-7 Years,1,Female Divorced/Married,None,2,Car/Other,24,None,Rent,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Others,15857,<100 DM,Unemployed,2,Male Divorced/Separated,Co-applicant,3,Car/Other,43,None,Own House,1,Highly Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,TV/Radio,1345,<100 DM,1-4 Years,4,Male Married/Widowed,None,3,Real Estate,26,Bank,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Car (New),1101,<100 DM,1-4 Years,3,Male Married/Widowed,None,2,Real Estate,27,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,12,Existing Credits Paid,TV/Radio,3016,<100 DM,1-4 Years,3,Male Married/Widowed,None,1,Car/Other,24,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Furniture/Equipment,2712,<100 DM,>7 Years,2,Male Single,None,2,Life Insurance,41,Bank,Own House,1,Skilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,8,Critical Account,Car (New),731,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,47,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,Furniture/Equipment,3780,<100 DM,<1 Year,3,Male Divorced/Separated,None,2,Car/Other,35,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,21,Critical Account,Car (New),1602,<100 DM,>7 Years,4,Male Married/Widowed,None,3,Car/Other,30,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,18,Critical Account,Car (New),3966,<100 DM,>7 Years,1,Female Divorced/Married,None,4,Real Estate,33,Bank,Rent,3,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,18,No Credits/All Paid,Business,4165,<100 DM,1-4 Years,2,Male Single,None,2,Car/Other,36,Stores,Own House,2,Skilled,2,No Telephone,Yes,Bad Credit
+< 0 DM,36,Existing Credits Paid,Car (Used),8335,Unknown/No Savings,>7 Years,3,Male Single,None,4,Unknown Property,47,None,Free,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,48,Delay in Paying,Business,6681,Unknown/No Savings,1-4 Years,4,Male Single,None,4,Unknown Property,38,None,Free,1,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,24,Delay in Paying,Business,2375,500-1000 DM,1-4 Years,4,Male Single,None,2,Car/Other,44,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Car (New),1216,<100 DM,<1 Year,4,Female Divorced/Married,None,3,Car/Other,23,None,Rent,1,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,45,No Credits/All Paid,Business,11816,<100 DM,>7 Years,2,Male Single,None,4,Car/Other,29,None,Rent,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,24,Existing Credits Paid,TV/Radio,5084,Unknown/No Savings,>7 Years,2,Female Divorced/Married,None,4,Car/Other,42,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,15,Existing Credits Paid,TV/Radio,2327,<100 DM,<1 Year,2,Female Divorced/Married,None,3,Real Estate,25,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,12,No Credits/All Paid,Car (New),1082,<100 DM,1-4 Years,4,Male Single,None,4,Car/Other,48,Bank,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,886,Unknown/No Savings,1-4 Years,4,Female Divorced/Married,None,2,Car/Other,21,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,4,Existing Credits Paid,Furniture/Equipment,601,<100 DM,<1 Year,1,Female Divorced/Married,None,3,Real Estate,23,None,Rent,1,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,24,Critical Account,Car (Used),2957,<100 DM,>7 Years,4,Male Single,None,4,Life Insurance,63,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Critical Account,TV/Radio,2611,<100 DM,>7 Years,4,Male Married/Widowed,Co-applicant,3,Real Estate,46,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Furniture/Equipment,5179,<100 DM,4-7 Years,4,Male Single,None,2,Life Insurance,29,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,21,Delay in Paying,Car (Used),2993,<100 DM,1-4 Years,3,Male Single,None,2,Real Estate,28,Stores,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Repairs,1943,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Real Estate,23,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,All Credits Paid,Business,1559,<100 DM,4-7 Years,4,Male Single,None,4,Car/Other,50,Bank,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Furniture/Equipment,3422,<100 DM,>7 Years,4,Male Single,None,4,Life Insurance,47,Bank,Own House,3,Skilled,2,Has Telephone,Yes,Good Credit
+0 to 200 DM,21,Existing Credits Paid,Furniture/Equipment,3976,Unknown/No Savings,4-7 Years,2,Male Single,None,3,Car/Other,35,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Car (New),6761,Unknown/No Savings,1-4 Years,2,Male Single,None,4,Car/Other,68,None,Rent,2,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,Car (New),1249,<100 DM,<1 Year,4,Male Married/Widowed,None,2,Real Estate,28,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,9,Existing Credits Paid,TV/Radio,1364,<100 DM,4-7 Years,3,Male Single,None,4,Real Estate,59,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,TV/Radio,709,<100 DM,>7 Years,4,Male Single,None,4,Real Estate,57,Stores,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,20,Critical Account,Car (New),2235,<100 DM,1-4 Years,4,Male Married/Widowed,Guarantor,2,Life Insurance,33,Bank,Rent,2,Skilled,1,No Telephone,No,Bad Credit
+No Checking Account,24,Critical Account,Car (Used),4042,Unknown/No Savings,4-7 Years,3,Male Single,None,4,Life Insurance,43,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,15,Critical Account,TV/Radio,1471,<100 DM,1-4 Years,4,Male Single,None,4,Unknown Property,35,None,Free,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,18,All Credits Paid,Car (New),1442,<100 DM,4-7 Years,4,Male Single,None,4,Unknown Property,32,None,Free,2,Unskilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,36,Delay in Paying,Car (New),10875,<100 DM,>7 Years,2,Male Single,None,2,Car/Other,45,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (New),1474,100-500 DM,<1 Year,4,Male Married/Widowed,None,3,Real Estate,33,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,10,Existing Credits Paid,Retraining,894,Unknown/No Savings,4-7 Years,4,Female Divorced/Married,None,3,Life Insurance,40,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,15,Critical Account,Furniture/Equipment,3343,<100 DM,1-4 Years,4,Male Single,None,2,Unknown Property,28,None,Free,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,15,Existing Credits Paid,Car (New),3959,<100 DM,1-4 Years,3,Female Divorced/Married,None,2,Life Insurance,29,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,9,Existing Credits Paid,Car (New),3577,100-500 DM,1-4 Years,1,Male Single,Guarantor,2,Real Estate,26,None,Rent,1,Skilled,2,No Telephone,No,Good Credit
+No Checking Account,24,Critical Account,Car (Used),5804,>1000 DM,1-4 Years,4,Male Single,None,2,Real Estate,27,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Delay in Paying,Business,2169,<100 DM,1-4 Years,4,Male Married/Widowed,None,2,Car/Other,28,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,TV/Radio,2439,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Real Estate,35,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,27,Critical Account,Furniture/Equipment,4526,>1000 DM,<1 Year,4,Male Single,None,2,Real Estate,32,Stores,Own House,2,Unskilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,10,Existing Credits Paid,Furniture/Equipment,2210,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,25,Bank,Rent,1,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,15,Existing Credits Paid,Furniture/Equipment,2221,500-1000 DM,1-4 Years,2,Female Divorced/Married,None,4,Car/Other,20,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,TV/Radio,2389,<100 DM,<1 Year,4,Female Divorced/Married,None,1,Car/Other,27,Stores,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Furniture/Equipment,3331,<100 DM,>7 Years,2,Male Single,None,4,Life Insurance,42,Stores,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Existing Credits Paid,Business,7409,Unknown/No Savings,>7 Years,3,Male Single,None,2,Life Insurance,37,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,652,<100 DM,>7 Years,4,Female Divorced/Married,None,4,Life Insurance,24,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Delay in Paying,Furniture/Equipment,7678,500-1000 DM,4-7 Years,2,Female Divorced/Married,None,4,Car/Other,40,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,6,Critical Account,Car (New),1343,<100 DM,>7 Years,1,Male Single,None,4,Real Estate,46,None,Own House,2,Skilled,2,No Telephone,No,Good Credit
+< 0 DM,24,Critical Account,Business,1382,100-500 DM,4-7 Years,4,Male Single,None,1,Real Estate,26,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,15,Existing Credits Paid,Domestic Appliances,874,Unknown/No Savings,<1 Year,4,Female Divorced/Married,None,1,Real Estate,24,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,Furniture/Equipment,3590,<100 DM,1-4 Years,2,Male Single,Co-applicant,2,Life Insurance,29,None,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,11,Critical Account,Car (New),1322,>1000 DM,1-4 Years,4,Female Divorced/Married,None,4,Car/Other,40,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,All Credits Paid,TV/Radio,1940,<100 DM,<1 Year,3,Male Single,Co-applicant,4,Unknown Property,36,Bank,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,36,Existing Credits Paid,TV/Radio,3595,<100 DM,>7 Years,4,Male Single,None,2,Car/Other,28,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,9,Existing Credits Paid,Car (New),1422,<100 DM,<1 Year,3,Male Single,None,2,Unknown Property,27,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,30,Critical Account,TV/Radio,6742,Unknown/No Savings,4-7 Years,2,Male Single,None,3,Life Insurance,36,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (Used),7814,<100 DM,4-7 Years,3,Male Single,None,3,Car/Other,38,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (Used),9277,Unknown/No Savings,1-4 Years,2,Male Divorced/Separated,None,4,Unknown Property,48,None,Free,1,Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,30,Critical Account,Car (New),2181,Unknown/No Savings,>7 Years,4,Male Single,None,4,Real Estate,36,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,TV/Radio,1098,<100 DM,Unemployed,4,Female Divorced/Married,None,4,Car/Other,65,None,Own House,2,Unemployed,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Existing Credits Paid,Furniture/Equipment,4057,<100 DM,4-7 Years,3,Male Divorced/Separated,None,3,Car/Other,43,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,Education,795,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Life Insurance,53,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,24,Critical Account,Business,2825,Unknown/No Savings,4-7 Years,4,Male Single,None,3,Unknown Property,34,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+0 to 200 DM,48,Existing Credits Paid,Business,15672,<100 DM,1-4 Years,2,Male Single,None,2,Car/Other,23,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,36,Critical Account,Car (New),6614,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,34,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,28,All Credits Paid,Car (Used),7824,Unknown/No Savings,<1 Year,3,Male Single,Guarantor,4,Real Estate,40,Bank,Rent,2,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,27,Critical Account,Business,2442,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,43,Stores,Own House,4,Highly Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,15,Critical Account,TV/Radio,1829,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,46,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Critical Account,Car (New),2171,<100 DM,1-4 Years,4,Male Single,None,4,Life Insurance,38,Bank,Own House,2,Unskilled,1,No Telephone,No,Good Credit
+0 to 200 DM,36,Critical Account,Car (Used),5800,<100 DM,1-4 Years,3,Male Single,None,4,Car/Other,34,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,18,Critical Account,TV/Radio,1169,Unknown/No Savings,1-4 Years,4,Male Single,None,3,Life Insurance,29,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,36,Delay in Paying,Car (Used),8947,Unknown/No Savings,4-7 Years,3,Male Single,None,2,Car/Other,31,Stores,Own House,1,Highly Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,21,Existing Credits Paid,TV/Radio,2606,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Life Insurance,28,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Furniture/Equipment,1592,>1000 DM,4-7 Years,3,Female Divorced/Married,None,2,Life Insurance,35,None,Own House,1,Skilled,1,No Telephone,No,Good Credit
+No Checking Account,15,Existing Credits Paid,Furniture/Equipment,2186,Unknown/No Savings,4-7 Years,1,Female Divorced/Married,None,4,Real Estate,33,Bank,Rent,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,Furniture/Equipment,4153,<100 DM,1-4 Years,2,Male Single,Co-applicant,3,Car/Other,42,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,16,Critical Account,Car (New),2625,<100 DM,>7 Years,2,Male Single,Guarantor,4,Life Insurance,43,Bank,Rent,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,20,Critical Account,Car (New),3485,Unknown/No Savings,<1 Year,2,Male Divorced/Separated,None,4,Real Estate,44,None,Own House,2,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,36,Critical Account,Car (Used),10477,Unknown/No Savings,>7 Years,2,Male Single,None,4,Unknown Property,42,None,Free,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Existing Credits Paid,TV/Radio,1386,Unknown/No Savings,1-4 Years,4,Male Married/Widowed,None,2,Real Estate,40,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,1278,<100 DM,>7 Years,4,Male Single,None,1,Real Estate,36,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,TV/Radio,1107,<100 DM,1-4 Years,2,Male Single,None,2,Real Estate,20,None,Rent,1,Highly Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,21,Existing Credits Paid,Car (New),3763,Unknown/No Savings,4-7 Years,2,Male Single,Co-applicant,2,Real Estate,24,None,Own House,1,Unskilled,1,No Telephone,No,Good Credit
+0 to 200 DM,36,Existing Credits Paid,Education,3711,Unknown/No Savings,1-4 Years,2,Male Married/Widowed,None,2,Car/Other,27,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Delay in Paying,Car (Used),3594,<100 DM,<1 Year,1,Female Divorced/Married,None,2,Life Insurance,46,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,Existing Credits Paid,Car (New),3195,Unknown/No Savings,1-4 Years,1,Female Divorced/Married,None,2,Real Estate,33,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,36,Delay in Paying,TV/Radio,4454,<100 DM,1-4 Years,4,Female Divorced/Married,None,4,Real Estate,34,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,24,Critical Account,Furniture/Equipment,4736,<100 DM,<1 Year,2,Female Divorced/Married,None,4,Car/Other,25,Bank,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,30,Existing Credits Paid,TV/Radio,2991,Unknown/No Savings,>7 Years,2,Female Divorced/Married,None,4,Car/Other,25,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,11,Existing Credits Paid,Business,2142,>1000 DM,>7 Years,1,Male Divorced/Separated,None,2,Real Estate,28,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,All Credits Paid,Business,3161,<100 DM,1-4 Years,4,Male Single,None,2,Life Insurance,31,None,Rent,1,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,48,No Credits/All Paid,Others,18424,<100 DM,1-4 Years,1,Female Divorced/Married,None,2,Life Insurance,32,Bank,Own House,1,Highly Skilled,1,Has Telephone,No,Bad Credit
+No Checking Account,10,Existing Credits Paid,Car (Used),2848,100-500 DM,1-4 Years,1,Male Single,Co-applicant,2,Real Estate,32,None,Own House,1,Skilled,2,No Telephone,Yes,Good Credit
+< 0 DM,6,Existing Credits Paid,Car (New),14896,<100 DM,>7 Years,1,Male Single,None,4,Unknown Property,68,Bank,Own House,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,2359,100-500 DM,Unemployed,1,Male Divorced/Separated,None,1,Life Insurance,33,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,3345,<100 DM,>7 Years,4,Male Single,None,2,Life Insurance,39,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,18,Critical Account,Furniture/Equipment,1817,<100 DM,1-4 Years,4,Female Divorced/Married,None,2,Unknown Property,28,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,48,Delay in Paying,TV/Radio,12749,500-1000 DM,4-7 Years,4,Male Single,None,1,Car/Other,37,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,9,Existing Credits Paid,TV/Radio,1366,<100 DM,<1 Year,3,Female Divorced/Married,None,4,Life Insurance,22,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,12,Existing Credits Paid,Car (New),2002,<100 DM,4-7 Years,3,Male Single,None,4,Life Insurance,30,None,Rent,1,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,24,All Credits Paid,Furniture/Equipment,6872,<100 DM,<1 Year,2,Male Divorced/Separated,None,1,Life Insurance,55,Bank,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,12,All Credits Paid,Car (New),697,<100 DM,<1 Year,4,Male Single,None,2,Car/Other,46,Bank,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,18,Critical Account,Furniture/Equipment,1049,<100 DM,<1 Year,4,Female Divorced/Married,None,4,Life Insurance,21,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,48,Existing Credits Paid,Car (Used),10297,<100 DM,4-7 Years,4,Male Single,None,4,Unknown Property,39,Stores,Free,3,Skilled,2,Has Telephone,Yes,Bad Credit
+No Checking Account,30,Existing Credits Paid,TV/Radio,1867,Unknown/No Savings,>7 Years,4,Male Single,None,4,Car/Other,58,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,12,Delay in Paying,Car (New),1344,<100 DM,1-4 Years,4,Male Single,None,2,Real Estate,43,None,Own House,2,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Furniture/Equipment,1747,<100 DM,<1 Year,4,Male Single,Co-applicant,1,Life Insurance,24,None,Own House,1,Unskilled,1,No Telephone,No,Good Credit
+0 to 200 DM,9,Existing Credits Paid,TV/Radio,1670,<100 DM,<1 Year,4,Female Divorced/Married,None,2,Car/Other,22,None,Own House,1,Skilled,1,Has Telephone,Yes,Bad Credit
+No Checking Account,9,Critical Account,Car (New),1224,<100 DM,1-4 Years,3,Male Single,None,1,Real Estate,30,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,TV/Radio,522,500-1000 DM,>7 Years,4,Male Single,None,4,Life Insurance,42,None,Own House,2,Skilled,2,Has Telephone,Yes,Good Credit
+< 0 DM,12,Existing Credits Paid,TV/Radio,1498,<100 DM,1-4 Years,4,Female Divorced/Married,None,1,Car/Other,23,Bank,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,30,Delay in Paying,TV/Radio,1919,100-500 DM,<1 Year,4,Male Single,None,3,Unknown Property,30,Stores,Own House,2,Highly Skilled,1,No Telephone,Yes,Bad Credit
+>= 200 DM,9,Existing Credits Paid,TV/Radio,745,<100 DM,1-4 Years,3,Female Divorced/Married,None,2,Real Estate,28,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,6,Existing Credits Paid,TV/Radio,2063,<100 DM,<1 Year,4,Male Married/Widowed,None,3,Car/Other,30,None,Rent,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,60,Existing Credits Paid,Education,6288,<100 DM,1-4 Years,4,Male Single,None,4,Unknown Property,42,None,Free,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Car (Used),6842,Unknown/No Savings,1-4 Years,2,Male Single,None,4,Life Insurance,46,None,Own House,2,Highly Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Car (New),3527,Unknown/No Savings,<1 Year,2,Male Single,None,3,Life Insurance,45,None,Own House,1,Highly Skilled,2,Has Telephone,Yes,Good Credit
+No Checking Account,10,Existing Credits Paid,Car (New),1546,<100 DM,1-4 Years,3,Male Single,None,2,Real Estate,31,None,Own House,1,Unskilled,2,No Telephone,No,Good Credit
+No Checking Account,24,Existing Credits Paid,Furniture/Equipment,929,Unknown/No Savings,4-7 Years,4,Male Single,None,2,Car/Other,31,Stores,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,4,Critical Account,Car (New),1455,<100 DM,4-7 Years,2,Male Single,None,1,Real Estate,42,None,Own House,3,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,15,Existing Credits Paid,Furniture/Equipment,1845,<100 DM,<1 Year,4,Female Divorced/Married,Guarantor,1,Life Insurance,46,None,Rent,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,48,No Credits/All Paid,Car (New),8358,500-1000 DM,<1 Year,1,Female Divorced/Married,None,1,Car/Other,30,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,All Credits Paid,Furniture/Equipment,3349,500-1000 DM,<1 Year,4,Male Single,None,4,Unknown Property,30,None,Free,1,Skilled,2,Has Telephone,Yes,Bad Credit
+No Checking Account,12,Existing Credits Paid,Car (New),2859,Unknown/No Savings,Unemployed,4,Male Single,None,4,Unknown Property,38,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,18,Existing Credits Paid,Furniture/Equipment,1533,<100 DM,<1 Year,4,Male Married/Widowed,Co-applicant,1,Life Insurance,43,None,Own House,1,Unskilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,3621,100-500 DM,>7 Years,2,Male Single,None,4,Car/Other,31,None,Own House,2,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,18,Critical Account,Business,3590,<100 DM,Unemployed,3,Male Married/Widowed,None,3,Car/Other,40,None,Own House,3,Unemployed,2,Has Telephone,Yes,Good Credit
+< 0 DM,36,Delay in Paying,Business,2145,<100 DM,4-7 Years,2,Male Single,None,1,Car/Other,24,None,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,24,Existing Credits Paid,Car (Used),4113,500-1000 DM,<1 Year,3,Female Divorced/Married,None,4,Car/Other,28,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,36,Existing Credits Paid,Furniture/Equipment,10974,<100 DM,Unemployed,4,Female Divorced/Married,None,2,Car/Other,26,None,Own House,2,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+< 0 DM,12,Existing Credits Paid,Car (New),1893,<100 DM,1-4 Years,4,Female Divorced/Married,Guarantor,4,Life Insurance,29,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,24,Critical Account,TV/Radio,1231,>1000 DM,>7 Years,4,Female Divorced/Married,None,4,Life Insurance,57,None,Rent,2,Highly Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,30,Critical Account,TV/Radio,3656,Unknown/No Savings,>7 Years,4,Male Single,None,4,Life Insurance,49,Stores,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,9,Critical Account,TV/Radio,1154,<100 DM,>7 Years,2,Male Single,None,4,Real Estate,37,None,Own House,3,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,28,Existing Credits Paid,Car (New),4006,<100 DM,1-4 Years,3,Male Single,None,2,Car/Other,45,None,Own House,1,Unskilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,24,Existing Credits Paid,Furniture/Equipment,3069,100-500 DM,>7 Years,4,Male Single,None,4,Unknown Property,30,None,Free,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,6,Critical Account,TV/Radio,1740,<100 DM,>7 Years,2,Male Married/Widowed,None,2,Real Estate,30,None,Rent,2,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,21,Delay in Paying,Car (New),2353,<100 DM,1-4 Years,1,Male Divorced/Separated,None,4,Life Insurance,47,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,15,Existing Credits Paid,Car (New),3556,Unknown/No Savings,1-4 Years,3,Male Single,None,2,Unknown Property,29,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,TV/Radio,2397,500-1000 DM,>7 Years,3,Male Single,None,2,Car/Other,35,Bank,Own House,2,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,6,Existing Credits Paid,Repairs,454,<100 DM,<1 Year,3,Male Married/Widowed,None,1,Life Insurance,22,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,30,Existing Credits Paid,TV/Radio,1715,Unknown/No Savings,1-4 Years,4,Female Divorced/Married,None,1,Car/Other,26,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,27,Critical Account,TV/Radio,2520,500-1000 DM,1-4 Years,4,Male Single,None,2,Life Insurance,23,None,Own House,2,Unskilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,15,Existing Credits Paid,TV/Radio,3568,<100 DM,>7 Years,4,Female Divorced/Married,None,2,Car/Other,54,Bank,Rent,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,42,Existing Credits Paid,TV/Radio,7166,Unknown/No Savings,4-7 Years,2,Male Married/Widowed,None,4,Life Insurance,29,None,Rent,1,Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,11,Critical Account,Car (New),3939,<100 DM,1-4 Years,1,Male Single,None,2,Real Estate,40,None,Own House,2,Unskilled,2,No Telephone,Yes,Good Credit
+0 to 200 DM,15,Existing Credits Paid,Repairs,1514,100-500 DM,1-4 Years,4,Male Single,Guarantor,2,Real Estate,22,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Existing Credits Paid,Car (New),7393,<100 DM,1-4 Years,1,Male Single,None,4,Life Insurance,43,None,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,24,All Credits Paid,Car (New),1193,<100 DM,Unemployed,1,Female Divorced/Married,Co-applicant,4,Unknown Property,29,None,Rent,2,Unemployed,1,No Telephone,Yes,Bad Credit
+< 0 DM,60,Existing Credits Paid,Business,7297,<100 DM,>7 Years,4,Male Single,Co-applicant,4,Unknown Property,36,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,30,Critical Account,TV/Radio,2831,<100 DM,1-4 Years,4,Female Divorced/Married,None,2,Car/Other,33,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+>= 200 DM,24,Existing Credits Paid,TV/Radio,1258,500-1000 DM,1-4 Years,3,Female Divorced/Married,None,3,Car/Other,57,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,6,Existing Credits Paid,TV/Radio,753,<100 DM,1-4 Years,2,Female Divorced/Married,Guarantor,3,Real Estate,64,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+0 to 200 DM,18,Delay in Paying,Business,2427,Unknown/No Savings,>7 Years,4,Male Single,None,2,Life Insurance,42,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,24,Delay in Paying,Car (New),2538,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,47,None,Own House,2,Unskilled,2,No Telephone,Yes,Bad Credit
+0 to 200 DM,15,All Credits Paid,Car (New),1264,100-500 DM,1-4 Years,2,Male Married/Widowed,None,2,Life Insurance,25,None,Rent,1,Skilled,1,No Telephone,Yes,Bad Credit
+0 to 200 DM,30,Critical Account,Furniture/Equipment,8386,<100 DM,4-7 Years,2,Male Single,None,2,Life Insurance,49,None,Own House,1,Skilled,1,No Telephone,Yes,Bad Credit
+No Checking Account,48,Existing Credits Paid,Business,4844,<100 DM,Unemployed,3,Male Single,None,2,Car/Other,33,Bank,Rent,1,Highly Skilled,1,Has Telephone,Yes,Bad Credit
+>= 200 DM,21,Existing Credits Paid,Car (New),2923,100-500 DM,1-4 Years,1,Female Divorced/Married,None,1,Car/Other,28,Bank,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Car (Used),8229,<100 DM,1-4 Years,2,Male Single,None,2,Life Insurance,26,None,Own House,1,Skilled,2,No Telephone,Yes,Bad Credit
+No Checking Account,24,Critical Account,Furniture/Equipment,2028,<100 DM,4-7 Years,2,Male Single,None,2,Life Insurance,30,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,15,Critical Account,Furniture/Equipment,1433,<100 DM,1-4 Years,4,Female Divorced/Married,None,3,Life Insurance,25,None,Rent,2,Skilled,1,No Telephone,Yes,Good Credit
+>= 200 DM,42,No Credits/All Paid,Business,6289,<100 DM,<1 Year,2,Male Divorced/Separated,None,1,Life Insurance,33,None,Own House,2,Skilled,1,No Telephone,Yes,Good Credit
+No Checking Account,13,Existing Credits Paid,TV/Radio,1409,100-500 DM,Unemployed,2,Female Divorced/Married,None,4,Real Estate,64,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,24,Existing Credits Paid,Car (Used),6579,<100 DM,Unemployed,4,Male Single,None,2,Unknown Property,29,None,Free,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+0 to 200 DM,24,Critical Account,TV/Radio,1743,<100 DM,>7 Years,4,Male Single,None,2,Life Insurance,48,None,Own House,2,Unskilled,1,No Telephone,Yes,Good Credit
+No Checking Account,12,Critical Account,Education,3565,Unknown/No Savings,<1 Year,2,Male Single,None,1,Life Insurance,37,None,Own House,2,Unskilled,2,No Telephone,Yes,Good Credit
+No Checking Account,15,All Credits Paid,TV/Radio,1569,100-500 DM,>7 Years,4,Male Single,None,4,Car/Other,34,Bank,Own House,1,Unskilled,2,No Telephone,Yes,Good Credit
+< 0 DM,18,Existing Credits Paid,TV/Radio,1936,Unknown/No Savings,4-7 Years,2,Male Married/Widowed,None,4,Car/Other,23,None,Rent,2,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,36,Existing Credits Paid,Furniture/Equipment,3959,<100 DM,Unemployed,4,Male Single,None,3,Life Insurance,30,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Car (New),2390,Unknown/No Savings,>7 Years,4,Male Single,None,3,Car/Other,50,None,Own House,1,Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,Furniture/Equipment,1736,<100 DM,4-7 Years,3,Female Divorced/Married,None,4,Real Estate,31,None,Own House,1,Unskilled,1,No Telephone,Yes,Good Credit
+< 0 DM,30,Existing Credits Paid,Car (Used),3857,<100 DM,1-4 Years,4,Male Divorced/Separated,None,4,Life Insurance,40,None,Own House,1,Highly Skilled,1,Has Telephone,Yes,Good Credit
+No Checking Account,12,Existing Credits Paid,TV/Radio,804,<100 DM,>7 Years,4,Male Single,None,4,Car/Other,38,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
+< 0 DM,45,Existing Credits Paid,TV/Radio,1845,<100 DM,1-4 Years,4,Male Single,None,4,Unknown Property,23,None,Free,1,Skilled,1,Has Telephone,Yes,Bad Credit
+0 to 200 DM,45,Critical Account,Car (Used),4576,100-500 DM,Unemployed,3,Male Single,None,4,Car/Other,27,None,Own House,1,Skilled,1,No Telephone,Yes,Good Credit
